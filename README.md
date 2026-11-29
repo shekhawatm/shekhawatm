@@ -94,6 +94,4 @@ The non-traditional ways to find people, beyond job boards and LinkedIn searches
 
 💼 [LinkedIn](https://www.linkedin.com/in/manishshekhawatradar/) · ✉️ [shekhawatm57@gmail.com](mailto:shekhawatm57@gmail.com) · 🏢 [Fireflies.ai](https://fireflies.ai) 
 
-<sub>Built with 🤖 Claude Code</sub>
 
-</div>
