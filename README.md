@@ -90,6 +90,8 @@ Built with Claude for my team's day-to-day work. Internal, so no public links.
 
 **[manish-portfolio](https://github.com/shekhawatm/manish-portfolio)**: a calm, product-style site with a ⌘K command menu, dark and light themes, and previews of the tools I build. Built with Next.js, Tailwind and Framer Motion.
 
+A newer version is in progress at **[manish-site-v3](https://manish-site-v3.vercel.app/)**.
+
 ---
 
 ## 🧪 Tools I use
