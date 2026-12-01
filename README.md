@@ -43,6 +43,28 @@ I add tools before headcount. Everything below is built with Claude and runs my 
 - 💬 **Ask chat.** Pick a question and get an answer from the site. Fred changes pose with each one.
 - ⚡ **Lighthouse** scores 98–100 for performance and 100 for accessibility, best practices and SEO.
 
+**Ollie's 12 moods**, each with the emoji it shows on the site:
+
+<table align="center">
+  <tr>
+    <td align="center"><img src="assets/ollie/happy.svg" width="64" alt="Ollie the owl, happy"><br><sub>😊 happy</sub></td>
+    <td align="center"><img src="assets/ollie/excited.svg" width="64" alt="Ollie the owl, excited"><br><sub>🤩 excited</sub></td>
+    <td align="center"><img src="assets/ollie/wink.svg" width="64" alt="Ollie the owl, wink"><br><sub>😉 wink</sub></td>
+    <td align="center"><img src="assets/ollie/love.svg" width="64" alt="Ollie the owl, love"><br><sub>😍 love</sub></td>
+    <td align="center"><img src="assets/ollie/shocked.svg" width="64" alt="Ollie the owl, shocked"><br><sub>😮 shocked</sub></td>
+    <td align="center"><img src="assets/ollie/sleepy.svg" width="64" alt="Ollie the owl, sleepy"><br><sub>😴 sleepy</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/ollie/thinking.svg" width="64" alt="Ollie the owl, thinking"><br><sub>🤔 thinking</sub></td>
+    <td align="center"><img src="assets/ollie/proud.svg" width="64" alt="Ollie the owl, proud"><br><sub>🥳 proud</sub></td>
+    <td align="center"><img src="assets/ollie/dizzy.svg" width="64" alt="Ollie the owl, dizzy"><br><sub>😵‍💫 dizzy</sub></td>
+    <td align="center"><img src="assets/ollie/curious.svg" width="64" alt="Ollie the owl, curious"><br><sub>🧐 curious</sub></td>
+    <td align="center"><img src="assets/ollie/laughing.svg" width="64" alt="Ollie the owl, laughing"><br><sub>😂 laughing</sub></td>
+    <td align="center"><img src="assets/ollie/cool.svg" width="64" alt="Ollie the owl, cool"><br><sub>😎 cool</sub></td>
+  </tr>
+</table>
+
+
 ### 🧪 Daily stack
 
 `Claude` · `Claude Code` · `Slack` · `Notion` · `Gem` · `Google Workspace` · `Steady` · `Shortcut` · `Fireflies.ai` · `Vercel`
