@@ -34,14 +34,32 @@ I add tools before headcount. Everything below is built with Claude and runs my 
 
 ### 🌐 My portfolio
 
-<img align="right" src="https://manish-portfolio-sepia.vercel.app/fred/pose-hips.webp" width="88" alt="Fred, the purple mascot, standing proud with hands on hips">
-
 **[manish-portfolio-sepia.vercel.app](https://manish-portfolio-sepia.vercel.app/)**: a calm, dark-first site about hiring, people ops and the tools I build. Press <kbd>⌘</kbd> <kbd>K</kbd> to jump anywhere.
 
 - 🤖 **Two mascots, one per spot.** Fred, a 3D purple character, appears in each section with a pose that fits it and an emoji badge for his mood: 👋 🌍 ✅ 🤔 🛠️ 🏆 💌
 - 🦉 **Ollie the owl** is the corner companion. It reacts as you scroll and click, and every line starts with a mood emoji: 😊 😮 🤔 😴 😎
 - 💬 **Ask chat.** Pick a question and get an answer from the site. Fred changes pose with each one.
 - ⚡ **Lighthouse** scores 98–100 for performance and 100 for accessibility, best practices and SEO.
+
+**Fred's 11 poses**, with the emoji badge he wears and where he appears on the site:
+
+<table align="center">
+  <tr>
+    <td align="center"><img src="assets/fred/pose-cal.webp" height="84" alt="Fred, the purple mascot, holding a calendar"><br><sub>👋 Hero</sub></td>
+    <td align="center"><img src="assets/fred/pose-brief.webp" height="84" alt="Fred, the purple mascot, holding up a sunny checklist"><br><sub>🌍 Journey</sub></td>
+    <td align="center"><img src="assets/fred/pose-email.webp" height="84" alt="Fred, the purple mascot, winking with an envelope"><br><sub>💌 Contact</sub></td>
+    <td align="center"><img src="assets/fred/pose-tasks.webp" height="84" alt="Fred, the purple mascot, ticking off a task list"><br><sub>✅ /journey</sub></td>
+    <td align="center"><img src="assets/fred/pose-notes.webp" height="84" alt="Fred, the purple mascot, sitting and writing notes"><br><sub>🤔 /approach</sub></td>
+    <td align="center"><img src="assets/fred/pose-laptop.webp" height="84" alt="Fred, the purple mascot, typing on a laptop"><br><sub>🛠️ /built</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/fred/pose-hips.webp" height="84" alt="Fred, the purple mascot, standing proud with hands on hips"><br><sub>🏆 /praise</sub></td>
+    <td align="center"><img src="assets/fred/pose-phone.webp" height="84" alt="Fred, the purple mascot, smiling at a phone"><br><sub>😊 /hello</sub></td>
+    <td align="center"><img src="assets/fred/pose-call.webp" height="84" alt="Fred, the purple mascot, on a call with a headset and laptop"><br><sub>👋 Ask</sub></td>
+    <td align="center"><img src="assets/fred/pose-rec.webp" height="84" alt="Fred, the purple mascot, holding up a video player"><br><sub>🤩 Ask</sub></td>
+    <td align="center"><img src="assets/fred/pose-capture.webp" height="84" alt="Fred, the purple mascot, sitting with a laptop"><br><sub>🛠️ Ask</sub></td>
+  </tr>
+</table>
 
 **Ollie's 12 moods**, each with the emoji it shows on the site:
 
