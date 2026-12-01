@@ -32,6 +32,17 @@ I add tools before headcount. Everything below is built with Claude and runs my 
 | 🔥 **Onboarding** | Campfire live tracker: every new hire's reviews, check-ins, feedback and shipped work in one view |
 | 🤖 **Automations** | A morning digest, review reminders, screening updates and pipeline audits that run on their own |
 
+### 🌐 My portfolio
+
+<img align="right" src="https://manish-portfolio-sepia.vercel.app/fred/pose-hips.webp" width="88" alt="Fred, the purple mascot, standing proud with hands on hips">
+
+**[manish-portfolio-sepia.vercel.app](https://manish-portfolio-sepia.vercel.app/)**: a calm, dark-first site about hiring, people ops and the tools I build. Press <kbd>⌘</kbd> <kbd>K</kbd> to jump anywhere.
+
+- 🤖 **Two mascots, one per spot.** Fred, a 3D purple character, appears in each section with a pose that fits it and an emoji badge for his mood: 👋 🌍 ✅ 🤔 🛠️ 🏆 💌
+- 🦉 **Ollie the owl** is the corner companion. It reacts as you scroll and click, and every line starts with a mood emoji: 😊 😮 🤔 😴 😎
+- 💬 **Ask chat.** Pick a question and get an answer from the site. Fred changes pose with each one.
+- ⚡ **Lighthouse** scores 98–100 for performance and 100 for accessibility, best practices and SEO.
+
 ### 🧪 Daily stack
 
 `Claude` · `Claude Code` · `Slack` · `Notion` · `Gem` · `Google Workspace` · `Steady` · `Shortcut` · `Fireflies.ai` · `Vercel`
