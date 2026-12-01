@@ -19,7 +19,7 @@ I build the hiring and HR systems that let a lean team scale globally, with Clau
 - 🤖 Not a software engineer by trade, but I build the tools my team needs with **Claude, Claude Code and AI agents**
 - 📦 GitHub keeps that work versioned and shareable
 - 🎯 Current goal: a daily commit habit and **1,000+ commits**
-- 🌐 My personal site, with a home page, five short subpages and Ollie the owl as a guide. Built with Next.js, Tailwind and Framer Motion.
+- 🌐 [My personal site](https://manish-portfolio-sepia.vercel.app/): a calm, product-style portfolio with a ⌘K command menu, dark and light themes, and previews of the tools I build. Built with Next.js, Tailwind and Framer Motion. A second version lives at [manish-site-v3](https://manish-site-v3.vercel.app/).
 
 ## 🔍 What I work on
 
