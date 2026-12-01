@@ -38,6 +38,3 @@ I add tools before headcount. Everything below is built with Claude and runs my 
 
 ---
 
-<div align="center">
-<sub>Built with 🤖 Claude Code · always up for a chat about hiring lean, global teams</sub>
-</div>
