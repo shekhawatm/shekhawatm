@@ -19,6 +19,25 @@
 |:---:|:---:|:---:|
 | up from 66% in 2021 | candidate experience survey | after rebuilding hiring end to end |
 
+### 🏢 Hired for and alongside teams at
+
+<table align="center">
+  <tr>
+    <td align="center"><img src="assets/logos/fireflies.svg" width="48" alt="Fireflies.ai logo"><br><sub>Fireflies.ai</sub></td>
+    <td align="center"><img src="assets/logos/pesto.svg" width="48" alt="Pesto Tech logo"><br><sub>Pesto Tech</sub></td>
+    <td align="center"><img src="assets/logos/oyo.svg" width="48" alt="OYO logo"><br><sub>OYO</sub></td>
+    <td align="center"><img src="assets/logos/amazon.svg" width="48" alt="Amazon logo"><br><sub>Amazon</sub></td>
+    <td align="center"><img src="assets/logos/flipkart.svg" width="48" alt="Flipkart logo"><br><sub>Flipkart</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/logos/uber.svg" width="48" alt="Uber logo"><br><sub>Uber</sub></td>
+    <td align="center"><img src="assets/logos/swiggy.svg" width="48" alt="Swiggy logo"><br><sub>Swiggy</sub></td>
+    <td align="center"><img src="assets/logos/walmart.svg" width="48" alt="Walmart Labs logo"><br><sub>Walmart Labs</sub></td>
+    <td align="center"><img src="assets/logos/myntra.svg" width="48" alt="Myntra logo"><br><sub>Myntra</sub></td>
+    <td align="center"><img src="assets/logos/visa.svg" width="48" alt="Visa logo"><br><sub>Visa</sub></td>
+  </tr>
+</table>
+
 ### 🛠️ What I build
 
 I add tools before headcount. Everything below is built with Claude and runs my team's day-to-day work.
