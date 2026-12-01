@@ -36,9 +36,12 @@ I add tools before headcount. Everything below is built with Claude and runs my 
 
 **[manish-portfolio-sepia.vercel.app](https://manish-portfolio-sepia.vercel.app/)**: a calm, dark-first site about hiring, people ops and the tools I build. Press <kbd>⌘</kbd> <kbd>K</kbd> to jump anywhere.
 
-- 🦉 **One mascot, Ollie the owl.** Each spot shows Ollie in a different emotion with a matching emoji badge, and a corner companion reacts as you scroll and click.
+- 🎨 **A colour for every page.** Each page and each home section has its own colour, in dark and light mode, so the site shifts as you move through it. Links, cards and the lit header band all take on that colour.
+- 🦉 **One mascot, Ollie the owl, only where it helps:** on the hero, in the Ask chat, and as a corner companion that reacts as you scroll and click.
 - 💬 **Ask chat.** Pick a question and get an answer from the site. Ollie's mood changes with each one.
-- ⚡ **Lighthouse** scores 98–100 for performance and 100 for accessibility, best practices and SEO.
+- ⚡ **Lighthouse** scores 97–100 for performance and 100 for accessibility, best practices and SEO, in both themes.
+
+<p align="center"><img src="https://img.shields.io/badge/Journey-blue-4080FF?style=flat-square" alt="Journey: blue"> <img src="https://img.shields.io/badge/Built-green-24BA74?style=flat-square" alt="Built: green"> <img src="https://img.shields.io/badge/Approach-plum-D64C8C?style=flat-square" alt="Approach: plum"> <img src="https://img.shields.io/badge/Praise-amber-ECA430?style=flat-square" alt="Praise: amber"> <img src="https://img.shields.io/badge/Hello-violet-8C76FF?style=flat-square" alt="Hello: violet"></p>
 
 **Ollie's 12 moods**, each with the emoji it shows on the site:
 
