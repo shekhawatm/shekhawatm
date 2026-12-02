@@ -50,7 +50,7 @@ I add tools before headcount. Everything below is built with Claude and runs my 
 
 **[Boolean Stringer](https://boolean-search-stringer.vercel.app)**: every search string for a role, in one go.
 
-Free, no sign-in. Press ⌘K in either one to jump anywhere.
+Free, no sign-in, built with React and TypeScript. Press ⌘K in either one to jump anywhere.
 
 | Area | Tools |
 |---|---|
