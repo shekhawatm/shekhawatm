@@ -44,14 +44,30 @@ I add tools before headcount. Everything below is built with Claude and runs my 
 
 **🧰 Sourcing Hub** (private, for my team): one connected workspace from the first search to the leadership report: X-ray and Boolean search builders, a plain-words talent search, a desk per role, a daily workbench and a coverage report. Syncs with Slack, Notion, Gmail and Gem twice a day.
 
-#### 🔓 Free sourcing tools, open to everyone
+#### Free tools
 
-| | Tool | What it does | Links |
-|:-:|---|---|---|
-| 🔍 | **[X-Ray Finder](https://xray-finder.vercel.app)** | One precise Google X-ray search across 16 networks, from LinkedIn and GitHub to Dribbble and Behance | [Try it](https://xray-finder.vercel.app) · [Code](https://github.com/shekhawatm/xray-finder) |
-| 🧩 | **[Boolean Search Stringer](https://boolean-search-stringer.vercel.app)** | Every Boolean search string for a role at once: LinkedIn Recruiter, Google X-ray, GitHub, X and portfolio sites | [Try it](https://boolean-search-stringer.vercel.app) · [Code](https://github.com/shekhawatm/boolean-search-stringer) |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<sub>Press <kbd>⌘</kbd> <kbd>K</kbd> (<kbd>Ctrl</kbd> <kbd>K</kbd> on Windows) in either tool for a command palette that jumps to any network, role or action. No sign-in, no tracking, and nothing leaves your browser.</sub>
+**[X-Ray Finder](https://xray-finder.vercel.app)**<br>
+<sub>Find the people others miss. One precise Google X-ray search across 16 networks.</sub>
+
+[Open ↗](https://xray-finder.vercel.app) · [Code](https://github.com/shekhawatm/xray-finder)
+
+</td>
+<td width="50%" valign="top">
+
+**[Boolean Stringer](https://boolean-search-stringer.vercel.app)**<br>
+<sub>Every search string, in one go. A ready pack for LinkedIn, Google and GitHub.</sub>
+
+[Open ↗](https://boolean-search-stringer.vercel.app) · [Code](https://github.com/shekhawatm/boolean-search-stringer)
+
+</td>
+</tr>
+</table>
+
+<sub><kbd>⌘</kbd> <kbd>K</kbd> jumps anywhere in either tool · Free · No sign-in · Nothing leaves your browser</sub>
 
 | Area | Tools |
 |---|---|
