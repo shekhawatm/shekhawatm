@@ -44,7 +44,14 @@ I add tools before headcount. Everything below is built with Claude and runs my 
 
 **🧰 Sourcing Hub** (private, for my team): one connected workspace from the first search to the leadership report: X-ray and Boolean search builders, a plain-words talent search, a desk per role, a daily workbench and a coverage report. Syncs with Slack, Notion, Gmail and Gem twice a day.
 
-**🔓 Free to use:** [X-Ray Finder](https://xray-finder.vercel.app) ([code](https://github.com/shekhawatm/xray-finder)) builds one precise Google X-ray search across 16 networks. [Boolean Search Stringer](https://boolean-search-stringer.vercel.app) ([code](https://github.com/shekhawatm/boolean-search-stringer)) builds every search string for a role at once. No sign-in, and nothing leaves your browser.
+#### 🔓 Free sourcing tools, open to everyone
+
+| | Tool | What it does | Links |
+|:-:|---|---|---|
+| 🔍 | **[X-Ray Finder](https://xray-finder.vercel.app)** | One precise Google X-ray search across 16 networks, from LinkedIn and GitHub to Dribbble and Behance | [Try it](https://xray-finder.vercel.app) · [Code](https://github.com/shekhawatm/xray-finder) |
+| 🧩 | **[Boolean Search Stringer](https://boolean-search-stringer.vercel.app)** | Every Boolean search string for a role at once: LinkedIn Recruiter, Google X-ray, GitHub, X and portfolio sites | [Try it](https://boolean-search-stringer.vercel.app) · [Code](https://github.com/shekhawatm/boolean-search-stringer) |
+
+<sub>No sign-in, no tracking, and nothing leaves your browser.</sub>
 
 | Area | Tools |
 |---|---|
