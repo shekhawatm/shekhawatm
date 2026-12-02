@@ -46,28 +46,11 @@ I add tools before headcount. Everything below is built with Claude and runs my 
 
 #### Free tools
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**[X-Ray Finder](https://xray-finder.vercel.app)**: find the people others miss, with one precise Google search across 16 networks.
 
-**[X-Ray Finder](https://xray-finder.vercel.app)**<br>
-<sub>Find the people others miss. One precise Google X-ray search across 16 networks.</sub>
+**[Boolean Stringer](https://boolean-search-stringer.vercel.app)**: every search string for a role, in one go.
 
-[Open ↗](https://xray-finder.vercel.app) · [Code](https://github.com/shekhawatm/xray-finder)
-
-</td>
-<td width="50%" valign="top">
-
-**[Boolean Stringer](https://boolean-search-stringer.vercel.app)**<br>
-<sub>Every search string, in one go. A ready pack for LinkedIn, Google and GitHub.</sub>
-
-[Open ↗](https://boolean-search-stringer.vercel.app) · [Code](https://github.com/shekhawatm/boolean-search-stringer)
-
-</td>
-</tr>
-</table>
-
-<sub><kbd>⌘</kbd> <kbd>K</kbd> jumps anywhere in either tool · Free · No sign-in · Nothing leaves your browser</sub>
+Free, no sign-in. Press ⌘K in either one to jump anywhere.
 
 | Area | Tools |
 |---|---|
@@ -78,7 +61,7 @@ I add tools before headcount. Everything below is built with Claude and runs my 
 
 ### 🌐 My portfolio
 
-**[manish-portfolio-sepia.vercel.app](https://manish-portfolio-sepia.vercel.app/)**: a calm, dark-first site about hiring, people ops and the tools I build. Press <kbd>⌘</kbd> <kbd>K</kbd> to jump anywhere.
+**[manish-portfolio-sepia.vercel.app](https://manish-portfolio-sepia.vercel.app/)**: a calm, dark-first site about hiring, people ops and the tools I build. Press ⌘K to jump anywhere.
 
 - 🎨 **A colour for every page.** Each page and each home section has its own colour, in dark and light mode, so the site shifts as you move through it. Links, cards and the lit header band all take on that colour.
 - 🦉 **One mascot, Ollie the owl, only where it helps:** on the hero, in the Ask chat, and as a corner companion that reacts as you scroll and click.
