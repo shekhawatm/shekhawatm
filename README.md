@@ -51,7 +51,7 @@ I add tools before headcount. Everything below is built with Claude and runs my 
 | 🔍 | **[X-Ray Finder](https://xray-finder.vercel.app)** | One precise Google X-ray search across 16 networks, from LinkedIn and GitHub to Dribbble and Behance | [Try it](https://xray-finder.vercel.app) · [Code](https://github.com/shekhawatm/xray-finder) |
 | 🧩 | **[Boolean Search Stringer](https://boolean-search-stringer.vercel.app)** | Every Boolean search string for a role at once: LinkedIn Recruiter, Google X-ray, GitHub, X and portfolio sites | [Try it](https://boolean-search-stringer.vercel.app) · [Code](https://github.com/shekhawatm/boolean-search-stringer) |
 
-<sub>No sign-in, no tracking, and nothing leaves your browser.</sub>
+<sub>Press <kbd>⌘</kbd> <kbd>K</kbd> (<kbd>Ctrl</kbd> <kbd>K</kbd> on Windows) in either tool for a command palette that jumps to any network, role or action. No sign-in, no tracking, and nothing leaves your browser.</sub>
 
 | Area | Tools |
 |---|---|
