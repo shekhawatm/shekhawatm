@@ -44,6 +44,8 @@ I add tools before headcount. Everything below is built with Claude and runs my 
 
 **🧰 Sourcing Hub** (private, for my team): one connected workspace from the first search to the leadership report: X-ray and Boolean search builders, a plain-words talent search, a desk per role, a daily workbench and a coverage report. Syncs with Slack, Notion, Gmail and Gem twice a day.
 
+**🤖 Manish People Ops Bot** (private, on Slack): a Slack bot I built with Devin that answers routine people-ops questions for the whole team so nobody waits on me: payslips, leave, holidays, policies and reimbursements from our Notion pages, plus live leave and check-in data from Calamari and Steady. It routes anything it shouldn't answer to the right owner, keeps sensitive topics in DMs and never shares pay or personal details in a channel. Being stress-tested with leadership, then rolling out company-wide.
+
 #### Free tools
 
 **[X-Ray Finder](https://xray-finder.vercel.app)**: find the people others miss, with one precise Google search across 16 networks.
@@ -54,7 +56,7 @@ Free, no sign-in, built with React and TypeScript. Press ⌘K in either one to j
 
 | Area | Tools |
 |---|---|
-| 🎯 **Hiring** | Pipeline tracker · live candidate board · assignment tracker · outreach agent · playbook generator |
+| 🎯 **Hiring** | Live pipeline tracker with ranked priorities, refreshed daily by a Claude agent · live candidate board · assignment tracker · outreach agent · playbook generator |
 | 🤝 **People Ops** | Payroll tracker · comp calculator · performance and bonus tool · self-updating org chart · onboarding kit |
 | 🔥 **Onboarding** | Campfire live tracker: every new hire's reviews, check-ins, feedback and shipped work in one view |
 | 🤖 **Automations** | A morning digest, review reminders, screening updates and pipeline audits that run on their own |
@@ -94,7 +96,7 @@ Free, no sign-in, built with React and TypeScript. Press ⌘K in either one to j
 
 ### 🧪 Daily stack
 
-`Claude` · `Claude Code` · `Slack` · `Notion` · `Gem` · `Google Workspace` · `Steady` · `Shortcut` · `Fireflies.ai` · `Vercel`
+`Claude` · `Claude Code` · `Devin` · `Slack` · `Notion` · `Gem` · `Google Workspace` · `Steady` · `Shortcut` · `Fireflies.ai` · `Vercel`
 
 ---
 
