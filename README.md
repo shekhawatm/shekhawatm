@@ -40,26 +40,28 @@
 
 ### 🛠️ What I build
 
-I add tools before headcount. Everything below is built with Claude and runs my team's day-to-day work.
+I add tools before headcount. Everything here is built with Claude and AI agents and runs my team's day-to-day work.
 
-**🧰 Sourcing Hub** (private, for my team): one connected workspace from the first search to the leadership report: X-ray and Boolean search builders, a plain-words talent search, a desk per role, a daily workbench and a coverage report. Syncs with Slack, Notion, Gmail and Gem twice a day.
+#### 🔒 Internal tools (private, for my team)
 
-**🤖 Manish People Ops Bot** (private, on Slack): a bot I built with Devin that answers the team's routine people-ops questions, so nobody has to wait on me. Sensitive topics stay private. Being tested with leadership before a company-wide rollout.
+- 🧭 **Hiring pipeline tracker**: every open role ranked by priority, with each candidate's stage and next step. A Claude agent refreshes it every morning.
+- 📈 **Team performance tracker**: work and automation review for the HR team. Encrypted, with a Slack sign-in for leadership.
+- 🔥 **Campfire live tracker**: every new hire's reviews, check-ins, feedback and shipped work in one view.
+- 🧰 **Sourcing Hub**: one workspace from the first search to the leadership report, synced with Slack, Notion, Gmail and Gem.
+- 🤖 **Manish People Ops Bot**: a Slack bot built with Devin that answers the team's routine people-ops questions. In testing with leadership.
 
-#### Free tools
+#### ⚙️ Also running behind the scenes
 
-**[X-Ray Finder](https://xray-finder.vercel.app)**: find the people others miss, with one precise Google search across 16 networks.
+- 🎯 **Hiring:** candidate board · assignment tracker · outreach agent · playbook generator
+- 🤝 **People ops:** payroll tracker · comp calculator · performance and bonus tool · self-updating org chart · onboarding kit
+- ⏰ **Automations:** morning digest · review reminders · screening updates · pipeline audits
 
-**[Boolean Stringer](https://boolean-search-stringer.vercel.app)**: every search string for a role, in one go.
+#### 🆓 Free tools
 
-Free, no sign-in, built with React and TypeScript. Press ⌘K in either one to jump anywhere.
+No sign-in, built with React and TypeScript. Press ⌘K in either one to jump anywhere.
 
-| Area | Tools |
-|---|---|
-| 🎯 **Hiring** | Live pipeline tracker with ranked priorities, refreshed daily by a Claude agent · live candidate board · assignment tracker · outreach agent · playbook generator |
-| 🤝 **People Ops** | Payroll tracker · comp calculator · performance and bonus tool · self-updating org chart · onboarding kit |
-| 🔥 **Onboarding** | Campfire live tracker: every new hire's reviews, check-ins, feedback and shipped work in one view |
-| 🤖 **Automations** | A morning digest, review reminders, screening updates and pipeline audits that run on their own |
+- **[X-Ray Finder](https://xray-finder.vercel.app)**: find the people others miss, with one precise Google search across 16 networks.
+- **[Boolean Stringer](https://boolean-search-stringer.vercel.app)**: every search string for a role, in one go.
 
 ### 🌐 My portfolio
 
@@ -92,7 +94,6 @@ Free, no sign-in, built with React and TypeScript. Press ⌘K in either one to j
     <td align="center"><img src="assets/ollie/cool.svg" width="64" alt="Ollie the owl, cool"><br><sub>😎 cool</sub></td>
   </tr>
 </table>
-
 
 ### 🧪 Daily stack
 
