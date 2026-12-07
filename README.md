@@ -44,7 +44,7 @@ I add tools before headcount. Everything below is built with Claude and runs my 
 
 **🧰 Sourcing Hub** (private, for my team): one connected workspace from the first search to the leadership report: X-ray and Boolean search builders, a plain-words talent search, a desk per role, a daily workbench and a coverage report. Syncs with Slack, Notion, Gmail and Gem twice a day.
 
-**🤖 Manish People Ops Bot** (private, on Slack): a Slack bot I built with Devin that answers routine people-ops questions for the whole team so nobody waits on me: payslips, leave, holidays, policies and reimbursements from our Notion pages, plus live leave and check-in data from Calamari and Steady. It routes anything it shouldn't answer to the right owner, keeps sensitive topics in DMs and never shares pay or personal details in a channel. Being stress-tested with leadership, then rolling out company-wide.
+**🤖 Manish People Ops Bot** (private, on Slack): a bot I built with Devin that answers the team's routine people-ops questions, so nobody has to wait on me. Sensitive topics stay private. Being tested with leadership before a company-wide rollout.
 
 #### Free tools
 
