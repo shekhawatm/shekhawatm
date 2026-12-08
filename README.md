@@ -70,7 +70,7 @@ No sign-in, built with React and TypeScript. Press ⌘K in either one to jump an
 - 🎨 **Deep canvas, soft glows.** A near-black page (soft lavender white in light mode) lit by violet, coral and orange glows, with glassy cards and one coral-to-orange accent.
 - 🦉 **One mascot, Ollie the owl, only where it helps:** on the hero, in the Ask chat, and as a corner companion that reacts as you scroll and click.
 - 💬 **Ask chat.** Pick a question and get an answer from the site. Ollie's mood changes with each one.
-- 🏆 **[Praise page](https://manish-portfolio-sepia.vercel.app/praise).** Award cards with the newest one up front, a spotlight recommendation and a quote wall that opens all 12, and certification tiles.
+- 🏆 **[Praise page](https://manish-portfolio-sepia.vercel.app/praise).** Five even award cards, each with its own icon, and a tile that sums them up (5 awards, one a year since 2021). Then a spotlight recommendation, a quote wall that opens all 12, and certification tiles with topic icons.
 - ⚡ **Lighthouse** scores 96–100 for performance and 100 for accessibility, best practices and SEO, in both themes.
 
 
