@@ -42,19 +42,20 @@
 
 I add tools before headcount. Everything here is built with Claude and AI agents and runs my team's day-to-day work.
 
-#### 🔒 Internal tools (private, for my team)
+#### 🔒 Internal tools (for my team)
 
 - 🧭 **Hiring pipeline tracker**: every open role ranked by priority, with each candidate's stage and next step. A Claude agent refreshes it every morning.
-- 📈 **Team performance tracker**: work and automation review for the HR team. Encrypted, with a Slack sign-in for leadership.
+- 📈 **HR team tracker**: work and automation review for the HR team. Encrypted, with a Slack sign-in for leadership.
+- 📮 **Assignment tracker**: every take-home assignment in one place: who to chase today, what's overdue and which submissions are waiting on our feedback. Refreshed from Gmail and Gem.
 - 🔥 **Campfire live tracker**: every new hire's reviews, check-ins, feedback and shipped work in one view.
-- 🧰 **Sourcing Hub**: one workspace from the first search to the leadership report, synced with Slack, Notion, Gmail and Gem.
+- 🧰 **[Sourcing Hub](https://github.com/shekhawatm/sourcing-hub)**: one workspace from the first search to the leadership report, synced with Slack, Notion, Gmail and Gem. The code is public.
 - 🤖 **Manish People Ops Bot**: a Slack bot built with Devin that answers the team's routine people-ops questions. In testing with leadership.
 
 #### ⚙️ Also running behind the scenes
 
-- 🎯 **Hiring:** candidate board · assignment tracker · outreach agent · playbook generator
+- 🎯 **Hiring:** candidate board · outreach agent · playbook generator
 - 🤝 **People ops:** payroll tracker · comp calculator · performance and bonus tool · self-updating org chart · onboarding kit
-- ⏰ **Automations:** morning digest · review reminders · screening updates · pipeline audits
+- ⏰ **Automations:** morning digest · Gmail triage · Gem applicant screening · #hiring-recs screening bot · review reminders · pipeline audits
 
 #### 🆓 Free tools
 
