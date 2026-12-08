@@ -67,12 +67,12 @@ No sign-in, built with React and TypeScript. Press ⌘K in either one to jump an
 
 **[manish-portfolio-sepia.vercel.app](https://manish-portfolio-sepia.vercel.app/)**: a calm, dark-first site about hiring, people ops and the tools I build. Press ⌘K to jump anywhere.
 
-- 🎨 **A colour for every page.** Each page and each home section has its own colour, in dark and light mode, so the site shifts as you move through it. Links, cards and the lit header band all take on that colour.
+- 🎨 **Deep canvas, soft glows.** A near-black page (soft lavender white in light mode) lit by violet, coral and orange glows, with glassy cards and one coral-to-orange accent.
 - 🦉 **One mascot, Ollie the owl, only where it helps:** on the hero, in the Ask chat, and as a corner companion that reacts as you scroll and click.
 - 💬 **Ask chat.** Pick a question and get an answer from the site. Ollie's mood changes with each one.
-- ⚡ **Lighthouse** scores 97–100 for performance and 100 for accessibility, best practices and SEO, in both themes.
+- 🏆 **[Praise page](https://manish-portfolio-sepia.vercel.app/praise).** Award cards with the newest one up front, a spotlight recommendation and a quote wall that opens all 12, and certification tiles.
+- ⚡ **Lighthouse** scores 96–100 for performance and 100 for accessibility, best practices and SEO, in both themes.
 
-<p align="center"><img src="https://img.shields.io/badge/Journey-blue-4080FF?style=flat-square" alt="Journey: blue"> <img src="https://img.shields.io/badge/Built-green-24BA74?style=flat-square" alt="Built: green"> <img src="https://img.shields.io/badge/Approach-plum-D64C8C?style=flat-square" alt="Approach: plum"> <img src="https://img.shields.io/badge/Praise-amber-ECA430?style=flat-square" alt="Praise: amber"> <img src="https://img.shields.io/badge/Hello-violet-8C76FF?style=flat-square" alt="Hello: violet"></p>
 
 **Ollie's 12 moods**, each with the emoji it shows on the site:
 
