@@ -70,8 +70,7 @@ The extensions and tricks I reach for every day, on top of the tools above.
 - 📧 **Email finders:** Hunter.io · RocketReach · Wiza · Kendo · Snov.io
 - 🤖 **Scrapers and sourcing platforms:** Phantombuster · SeekOut · hireEZ
 - 🔍 **Sourcing hacks:**
-  - **Google X-ray search** across LinkedIn and 15 more networks, built into [X-Ray Finder](https://xray-finder.vercel.app)
-  - **Boolean strings** ready for every role, in one go with [Boolean Stringer](https://boolean-search-stringer.vercel.app)
+  - **Google X-ray and Boolean searches**, built with my two free tools above
   - **Developer sourcing** on GitHub, Stack Overflow and Kaggle
   - **LinkedIn Recruiter tricks:** saved searches, spotlights and smart filters
 
