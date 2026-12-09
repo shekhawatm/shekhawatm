@@ -68,8 +68,9 @@ No sign-in, built with React and TypeScript. Press ⌘K in either one to jump an
 
 The extensions and tricks I reach for every day, on top of the tools above.
 
-- 🧩 **Chrome extensions:** ContactOut · Lusha · SignalHire · Apollo.io
-- 📧 **Email finders:** Hunter.io · RocketReach · Wiza · Kendo
+- 🧩 **Chrome extensions:** ContactOut · Lusha · SignalHire · Apollo.io · Dux-Soup
+- 📧 **Email finders:** Hunter.io · RocketReach · Wiza · Kendo · Snov.io
+- 🤖 **Scrapers and sourcing platforms:** Phantombuster · SeekOut · hireEZ
 - 🔍 **Sourcing hacks:**
   - **Google X-ray search** across LinkedIn and 15 more networks, built into [X-Ray Finder](https://xray-finder.vercel.app)
   - **Boolean strings** ready for every role, in one go with [Boolean Stringer](https://boolean-search-stringer.vercel.app)
