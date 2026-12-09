@@ -34,6 +34,19 @@
   <img src="assets/logos/visa.svg" height="40" alt="Visa" title="Visa">
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Fireflies.ai-7E3AF2?style=flat-square" alt="Fireflies.ai">
+  <img src="https://img.shields.io/badge/Pesto%20Tech-111111?style=flat-square" alt="Pesto Tech">
+  <img src="https://img.shields.io/badge/OYO-EE2E24?style=flat-square" alt="OYO">
+  <img src="https://img.shields.io/badge/Amazon-FF9900?style=flat-square" alt="Amazon">
+  <img src="https://img.shields.io/badge/Flipkart-2874F0?style=flat-square" alt="Flipkart">
+  <img src="https://img.shields.io/badge/Uber-000000?style=flat-square" alt="Uber">
+  <img src="https://img.shields.io/badge/Swiggy-FC8019?style=flat-square" alt="Swiggy">
+  <img src="https://img.shields.io/badge/Walmart%20Labs-0071CE?style=flat-square" alt="Walmart Labs">
+  <img src="https://img.shields.io/badge/Myntra-FF3F6C?style=flat-square" alt="Myntra">
+  <img src="https://img.shields.io/badge/Visa-1A1F71?style=flat-square" alt="Visa">
+</p>
+
 <p align="center"><img src="https://img.shields.io/badge/%2B-a%20lot%20of%20startups%20along%20the%20way-7E3AF2?style=flat-square" alt="Plus a lot of startups along the way"></p>
 
 ### 🛠️ What I build
