@@ -64,6 +64,18 @@ No sign-in, built with React and TypeScript. Press ⌘K in either one to jump an
 - **[X-Ray Finder](https://xray-finder.vercel.app)**: find the people others miss, with one precise Google search across 16 networks.
 - **[Boolean Stringer](https://boolean-search-stringer.vercel.app)**: every search string for a role, in one go.
 
+### 🧲 My sourcing toolkit
+
+The extensions and tricks I reach for every day, on top of the tools above.
+
+- 🧩 **Chrome extensions:** ContactOut · Lusha · SignalHire · Apollo.io
+- 📧 **Email finders:** Hunter.io · RocketReach · Wiza · Kendo
+- 🔍 **Sourcing hacks:**
+  - **Google X-ray search** across LinkedIn and 15 more networks, built into [X-Ray Finder](https://xray-finder.vercel.app)
+  - **Boolean strings** ready for every role, in one go with [Boolean Stringer](https://boolean-search-stringer.vercel.app)
+  - **Developer sourcing** on GitHub, Stack Overflow and Kaggle
+  - **LinkedIn Recruiter tricks:** saved searches, spotlights and smart filters
+
 ### 🌐 My portfolio
 
 **[manish-portfolio-sepia.vercel.app](https://manish-portfolio-sepia.vercel.app/)**: a calm, dark-first site about hiring, people ops and the tools I build. Press ⌘K to jump anywhere.
