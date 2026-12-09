@@ -98,7 +98,18 @@ No sign-in, built with React and TypeScript. Press ⌘K in either one to jump an
 
 ### 🧪 Daily stack
 
-`Claude` · `Claude Code` · `Devin` · `Slack` · `Notion` · `Gem` · `Google Workspace` · `Steady` · `Shortcut` · `Fireflies.ai` · `Vercel`
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white)
+![Devin](https://img.shields.io/badge/Devin-1F2937?style=flat-square)
+![Slack](https://img.shields.io/badge/Slack-4A154B?style=flat-square&logo=slack&logoColor=white)
+![Notion](https://img.shields.io/badge/Notion-111111?style=flat-square&logo=notion&logoColor=white)
+![Gem](https://img.shields.io/badge/Gem-5B46E5?style=flat-square)
+![Google Workspace](https://img.shields.io/badge/Google%20Workspace-4285F4?style=flat-square&logo=google&logoColor=white)
+![Steady](https://img.shields.io/badge/Steady-0F766E?style=flat-square)
+![Shortcut](https://img.shields.io/badge/Shortcut-2F6FDB?style=flat-square&logo=shortcut&logoColor=white)
+![Fireflies.ai](https://img.shields.io/badge/Fireflies.ai-7E3AF2?style=flat-square)
+![Vercel](https://img.shields.io/badge/Vercel-111111?style=flat-square&logo=vercel&logoColor=white)
 
 ---
 
+💬 **Let's talk** about hiring, people ops or AI agents for recruiting: [LinkedIn](https://www.linkedin.com/in/manishshekhawatradar/) · [Email](mailto:shekhawatm57@gmail.com) · [Portfolio](https://manish-portfolio-sepia.vercel.app/)
