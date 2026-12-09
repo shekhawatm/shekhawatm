@@ -15,9 +15,9 @@
 
 ### 📊 Measured, not claimed
 
-| **94%** | **98%** | **33%** |
-|:---:|:---:|:---:|
-| offer acceptance<br><sub>up from 66% in 2021</sub> | rate us 4.5+/5<br><sub>candidate survey</sub> | faster time-to-hire<br><sub>after a hiring rebuild</sub> |
+- **94% offer acceptance**, up from 66% in 2021
+- **98% of candidates rate us 4.5 or higher** out of 5 in our candidate survey
+- **33% faster time-to-hire** after rebuilding how we hire
 
 ### 🏢 Hired for and alongside teams at
 
