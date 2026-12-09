@@ -34,7 +34,7 @@
   <img src="assets/logos/visa.svg" height="40" alt="Visa" title="Visa">
 </p>
 
-<p align="center"><sub>Fireflies.ai · Pesto Tech · OYO · Amazon · Flipkart · Uber · Swiggy · Walmart Labs · Myntra · Visa<br>…and a lot of startups along the way</sub></p>
+<p align="center"><img src="https://img.shields.io/badge/%2B-a%20lot%20of%20startups%20along%20the%20way-7E3AF2?style=flat-square" alt="Plus a lot of startups along the way"></p>
 
 ### 🛠️ What I build
 
