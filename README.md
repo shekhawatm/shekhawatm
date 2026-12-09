@@ -21,24 +21,20 @@
 
 ### 🏢 Hired for and alongside teams at
 
-<table align="center">
-  <tr>
-    <td align="center"><img src="assets/logos/fireflies.svg" width="48" alt="Fireflies.ai logo"><br><sub>Fireflies.ai</sub></td>
-    <td align="center"><img src="assets/logos/pesto.svg" width="48" alt="Pesto Tech logo"><br><sub>Pesto Tech</sub></td>
-    <td align="center"><img src="assets/logos/oyo.svg" width="48" alt="OYO logo"><br><sub>OYO</sub></td>
-    <td align="center"><img src="assets/logos/amazon.svg" width="48" alt="Amazon logo"><br><sub>Amazon</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="assets/logos/flipkart.svg" width="48" alt="Flipkart logo"><br><sub>Flipkart</sub></td>
-    <td align="center"><img src="assets/logos/uber.svg" width="48" alt="Uber logo"><br><sub>Uber</sub></td>
-    <td align="center"><img src="assets/logos/swiggy.svg" width="48" alt="Swiggy logo"><br><sub>Swiggy</sub></td>
-    <td align="center"><img src="assets/logos/walmart.svg" width="48" alt="Walmart Labs logo"><br><sub>Walmart Labs</sub></td>
-  </tr>
-  <tr>
-    <td align="center" colspan="2"><img src="assets/logos/myntra.svg" width="48" alt="Myntra logo"><br><sub>Myntra</sub></td>
-    <td align="center" colspan="2"><img src="assets/logos/visa.svg" width="48" alt="Visa logo"><br><sub>Visa</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/logos/fireflies.svg" height="40" alt="Fireflies.ai" title="Fireflies.ai">&nbsp;
+  <img src="assets/logos/pesto.svg" height="40" alt="Pesto Tech" title="Pesto Tech">&nbsp;
+  <img src="assets/logos/oyo.svg" height="40" alt="OYO" title="OYO">&nbsp;
+  <img src="assets/logos/amazon.svg" height="40" alt="Amazon" title="Amazon">&nbsp;
+  <img src="assets/logos/flipkart.svg" height="40" alt="Flipkart" title="Flipkart">&nbsp;
+  <img src="assets/logos/uber.svg" height="40" alt="Uber" title="Uber">&nbsp;
+  <img src="assets/logos/swiggy.svg" height="40" alt="Swiggy" title="Swiggy">&nbsp;
+  <img src="assets/logos/walmart.svg" height="40" alt="Walmart Labs" title="Walmart Labs">&nbsp;
+  <img src="assets/logos/myntra.svg" height="40" alt="Myntra" title="Myntra">&nbsp;
+  <img src="assets/logos/visa.svg" height="40" alt="Visa" title="Visa">
+</p>
+
+<p align="center"><sub>Fireflies.ai · Pesto Tech · OYO · Amazon · Flipkart · Uber · Swiggy · Walmart Labs · Myntra · Visa<br>…and a lot of startups along the way</sub></p>
 
 ### 🛠️ What I build
 
