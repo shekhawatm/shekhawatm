@@ -27,14 +27,16 @@
     <td align="center"><img src="assets/logos/pesto.svg" width="48" alt="Pesto Tech logo"><br><sub>Pesto Tech</sub></td>
     <td align="center"><img src="assets/logos/oyo.svg" width="48" alt="OYO logo"><br><sub>OYO</sub></td>
     <td align="center"><img src="assets/logos/amazon.svg" width="48" alt="Amazon logo"><br><sub>Amazon</sub></td>
-    <td align="center"><img src="assets/logos/flipkart.svg" width="48" alt="Flipkart logo"><br><sub>Flipkart</sub></td>
   </tr>
   <tr>
+    <td align="center"><img src="assets/logos/flipkart.svg" width="48" alt="Flipkart logo"><br><sub>Flipkart</sub></td>
     <td align="center"><img src="assets/logos/uber.svg" width="48" alt="Uber logo"><br><sub>Uber</sub></td>
     <td align="center"><img src="assets/logos/swiggy.svg" width="48" alt="Swiggy logo"><br><sub>Swiggy</sub></td>
     <td align="center"><img src="assets/logos/walmart.svg" width="48" alt="Walmart Labs logo"><br><sub>Walmart Labs</sub></td>
-    <td align="center"><img src="assets/logos/myntra.svg" width="48" alt="Myntra logo"><br><sub>Myntra</sub></td>
-    <td align="center"><img src="assets/logos/visa.svg" width="48" alt="Visa logo"><br><sub>Visa</sub></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2"><img src="assets/logos/myntra.svg" width="48" alt="Myntra logo"><br><sub>Myntra</sub></td>
+    <td align="center" colspan="2"><img src="assets/logos/visa.svg" width="48" alt="Visa logo"><br><sub>Visa</sub></td>
   </tr>
 </table>
 
@@ -96,12 +98,14 @@ The extensions and tricks I reach for every day, on top of the tools above.
     <td align="center"><img src="assets/ollie/excited.svg" width="64" alt="Ollie the owl, excited"><br><sub>🤩 excited</sub></td>
     <td align="center"><img src="assets/ollie/wink.svg" width="64" alt="Ollie the owl, wink"><br><sub>😉 wink</sub></td>
     <td align="center"><img src="assets/ollie/love.svg" width="64" alt="Ollie the owl, love"><br><sub>😍 love</sub></td>
-    <td align="center"><img src="assets/ollie/shocked.svg" width="64" alt="Ollie the owl, shocked"><br><sub>😮 shocked</sub></td>
-    <td align="center"><img src="assets/ollie/sleepy.svg" width="64" alt="Ollie the owl, sleepy"><br><sub>😴 sleepy</sub></td>
   </tr>
   <tr>
+    <td align="center"><img src="assets/ollie/shocked.svg" width="64" alt="Ollie the owl, shocked"><br><sub>😮 shocked</sub></td>
+    <td align="center"><img src="assets/ollie/sleepy.svg" width="64" alt="Ollie the owl, sleepy"><br><sub>😴 sleepy</sub></td>
     <td align="center"><img src="assets/ollie/thinking.svg" width="64" alt="Ollie the owl, thinking"><br><sub>🤔 thinking</sub></td>
     <td align="center"><img src="assets/ollie/proud.svg" width="64" alt="Ollie the owl, proud"><br><sub>🥳 proud</sub></td>
+  </tr>
+  <tr>
     <td align="center"><img src="assets/ollie/dizzy.svg" width="64" alt="Ollie the owl, dizzy"><br><sub>😵‍💫 dizzy</sub></td>
     <td align="center"><img src="assets/ollie/curious.svg" width="64" alt="Ollie the owl, curious"><br><sub>🧐 curious</sub></td>
     <td align="center"><img src="assets/ollie/laughing.svg" width="64" alt="Ollie the owl, laughing"><br><sub>😂 laughing</sub></td>
