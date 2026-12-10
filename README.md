@@ -100,7 +100,7 @@ The extensions and tricks I reach for every day, on top of the tools above.
 - 💬 **Ask chat.** Pick a question and get an answer from the site. Ollie's mood changes with each one.
 - 🧭 **[Journey page](https://manish-portfolio-sepia.vercel.app/journey).** Every company on one list, with the climb at Fireflies.ai as a small ladder. Then a changelog by year with a floating year filter, off-sites, the teams I built and the countries I've hired in.
 - 🧰 **[Built](https://manish-portfolio-sepia.vercel.app/built) and [Approach](https://manish-portfolio-sepia.vercel.app/approach).** Built shows four tools as product previews, then every other tool in one calm list. Approach sets out the five rules I hire by.
-- 🏆 **[Praise page](https://manish-portfolio-sepia.vercel.app/praise).** Five even award cards, each with its own icon, and a tile that sums them up (5 awards, one a year since 2021). Then a spotlight recommendation, a quote wall that opens all 12, and certification tiles with topic icons.
+- 🏆 **[Praise page](https://manish-portfolio-sepia.vercel.app/praise).** An at-a-glance row (awards, recommendations, certifications, earlier wins) that jumps to each section. Five award cards, each with its own icon, beside a shelf of all five that pops in from 2021 to 2025. Then a spotlight recommendation, a quote wall that opens all 12, and certification tiles. A soft reflective sheen crosses each card as it scrolls in.
 - ⚡ **Lighthouse** scores 98–100 for performance and 100 for accessibility, best practices and SEO, in both themes.
 
 
