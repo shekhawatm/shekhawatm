@@ -99,8 +99,9 @@ The extensions and tricks I reach for every day, on top of the tools above.
 - 🦉 **One mascot, Ollie the owl, only where it helps:** on the hero, in the Ask chat, and as a corner companion that reacts as you scroll and click (hidden on phones, so it never covers text).
 - 💬 **Ask chat.** Pick a question and get an answer from the site. Ollie's mood changes with each one.
 - 🧭 **[Journey page](https://manish-portfolio-sepia.vercel.app/journey).** Every company on one list, with the climb at Fireflies.ai as a small ladder. Then a changelog by year with a floating year filter, off-sites, the teams I built and the countries I've hired in.
+- 🧰 **[Built](https://manish-portfolio-sepia.vercel.app/built) and [Approach](https://manish-portfolio-sepia.vercel.app/approach).** Built shows four tools as product previews, then every other tool in one calm list. Approach sets out the five rules I hire by.
 - 🏆 **[Praise page](https://manish-portfolio-sepia.vercel.app/praise).** Five even award cards, each with its own icon, and a tile that sums them up (5 awards, one a year since 2021). Then a spotlight recommendation, a quote wall that opens all 12, and certification tiles with topic icons.
-- ⚡ **Lighthouse** scores 99–100 for performance and 100 for accessibility, best practices and SEO, in both themes.
+- ⚡ **Lighthouse** scores 98–100 for performance and 100 for accessibility, best practices and SEO, in both themes.
 
 
 **Ollie's 12 moods**, each with the emoji it shows on the site:
