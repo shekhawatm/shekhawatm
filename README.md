@@ -72,8 +72,10 @@ I add tools before headcount. Everything here is built with Claude and AI agents
 
 No sign-in, built with React and TypeScript. Press ⌘K in either one to jump anywhere.
 
-- **[X-Ray Finder](https://xray-finder.vercel.app)**: find the people others miss, with one precise Google search across 16 networks.
-- **[Boolean Stringer](https://boolean-search-stringer.vercel.app)**: every search string for a role, in one go.
+- **[X-Ray Finder](https://xray-finder.vercel.app)** · [⭐ repo](https://github.com/shekhawatm/xray-finder): find the people others miss, with one precise Google search across 16 networks.
+- **[Boolean Stringer](https://boolean-search-stringer.vercel.app)** · [⭐ repo](https://github.com/shekhawatm/boolean-search-stringer): every search string for a role, in one go.
+
+⭐ If either one saves you time, a star on GitHub helps other recruiters find it.
 
 ### 🧲 My sourcing toolkit
 
