@@ -93,11 +93,12 @@ The extensions and tricks I reach for every day, on top of the tools above.
 
 **[manish-portfolio-sepia.vercel.app](https://manish-portfolio-sepia.vercel.app/)**: a calm, dark-first site about hiring, people ops and the tools I build. Press ⌘K to jump anywhere.
 
-- 🎨 **Deep canvas, soft glows.** A near-black page (soft lavender white in light mode) lit by violet, coral and orange glows, with glassy cards and one coral-to-orange accent.
+- 🎨 **Deep canvas, soft glows.** A near-black page (soft lavender white in light mode) lit by faint violet, coral and orange glows, with neutral glass cards and one coral-to-orange accent. Colour stays in the background, never on the cards.
+- 📱 **Easy on phones and tablets.** A small menu at the top right opens every page and Say hello, with big tap targets, keyboard support and Esc to close.
 - 🦉 **One mascot, Ollie the owl, only where it helps:** on the hero, in the Ask chat, and as a corner companion that reacts as you scroll and click.
 - 💬 **Ask chat.** Pick a question and get an answer from the site. Ollie's mood changes with each one.
 - 🏆 **[Praise page](https://manish-portfolio-sepia.vercel.app/praise).** Five even award cards, each with its own icon, and a tile that sums them up (5 awards, one a year since 2021). Then a spotlight recommendation, a quote wall that opens all 12, and certification tiles with topic icons.
-- ⚡ **Lighthouse** scores 96–100 for performance and 100 for accessibility, best practices and SEO, in both themes.
+- ⚡ **Lighthouse** scores 98–100 for performance and 100 for accessibility, best practices and SEO, in both themes.
 
 
 **Ollie's 12 moods**, each with the emoji it shows on the site:
