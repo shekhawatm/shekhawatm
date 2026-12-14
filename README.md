@@ -93,14 +93,14 @@ The extensions and tricks I reach for every day, on top of the tools above.
 
 **[manish-portfolio-sepia.vercel.app](https://manish-portfolio-sepia.vercel.app/)**: a calm, dark-first site about hiring, people ops and the tools I build, made to be skimmed in two minutes. Press ⌘K to jump anywhere.
 
-- 🎨 **Deep canvas, faint glows.** A near-black page (soft lavender white in light mode) with faint background light, neutral glass cards, neutral grey icons and one coral-to-orange accent. The only other colour is the real company logos. Nothing shimmers or wiggles.
+- 🎨 **Deep canvas, faint glows.** A near-black page (soft lavender white in light mode) with faint background light, neutral glass cards, neutral grey icons and one coral-to-orange accent. The only other colour is the real company logos, plus the Praise and Built pages. Nothing shimmers or wiggles.
 - 🏠 **A short home page.** The first screen is just the headline, two buttons and the companies I've hired for. Then proof numbers, the journey, the tools, kind words and a way to say hello.
 - 📱 **Easy on phones and tablets.** A small menu at the top right opens every page and Say hello, with big tap targets, keyboard support and Esc to close.
 - 👆 **A quiet click feel.** Buttons, filters and cards press in slightly when clicked, with no tap flash on phones.
 - 🦉 **One mascot, Ollie the owl:** a corner companion that reacts as you scroll and click (hidden on phones, so it never covers text).
 - 🧭 **[Journey page](https://manish-portfolio-sepia.vercel.app/journey).** Every company on one list, with the climb at Fireflies.ai as a small ladder. Then a changelog that opens on the latest three years (one click shows the rest), with a floating year filter, off-sites, the teams I built and the countries I've hired in.
-- 🧰 **[Built](https://manish-portfolio-sepia.vercel.app/built) and [Approach](https://manish-portfolio-sepia.vercel.app/approach).** Built shows four tools as product previews, then every other tool in one calm list. Approach sets out the five rules I hire by.
-- 🏆 **[Praise page](https://manish-portfolio-sepia.vercel.app/praise).** An at-a-glance row (awards, recommendations, certifications, earlier wins) that jumps to each section. Five award cards beside a shelf of all five that pops in from 2021 to 2025. Then a spotlight recommendation, a quote wall that opens all 12, and certification tiles.
+- 🧰 **[Built](https://manish-portfolio-sepia.vercel.app/built) and [Approach](https://manish-portfolio-sepia.vercel.app/approach).** Built sorts 24 tools into four colour-coded categories (Recruiting blue, Sourcing teal, People Ops violet, Automation amber). Tiles with counts filter the page, four tools show as product previews, and the rest sit in one card per category. Approach sets out the five rules I hire by.
+- 🏆 **[Praise page](https://manish-portfolio-sepia.vercel.app/praise).** The one colourful page, so every item is easy to find again. A colour-coded at-a-glance row jumps to each section. Five award cards, each with its own icon and colour (an orange flame, a gold bolt, a violet rocket and so on), beside a shelf of all five that pops in from 2021 to 2025. Twelve recommendations, each with a theme tag in its own colour (Trust, Grit, Communication and more) and its key line in bold above the full quote. Certification tiles in each issuer's brand colour.
 - ⚡ **Lighthouse** scores 99–100 for performance and 100 for accessibility, best practices and SEO, in both themes.
 
 
