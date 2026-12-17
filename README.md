@@ -109,7 +109,7 @@ The extensions and tricks I reach for every day, on top of the tools above.
 - 🧑‍🎨 **Characters everywhere:** my cartoon waves from every page header, tap it on Home and it flips to reveal Ollie, and a taped sticky note and a signature finish the page.
 - 🎛️ **Live, not screenshots:** the work cards show the actual tools, a candidate board moves a card every few seconds, and the tools board lets you drag all 22 tools around.
 - 🛩️ **A paper plane:** click or copy my email and a little plane flies off the button.
-- 🦉 **Ollie and Pebble:** Ollie keeps you company with 12 moods, and Pebble the stone breathes quietly above the footer and watches the plane go.
+- 🦉 **Ollie the owl:** keeps you company in the corner, with 12 moods to tap through.
 
 **🗺️ Quick tour**
 
@@ -123,8 +123,6 @@ The extensions and tricks I reach for every day, on top of the tools above.
 | 👋&nbsp;[Say&nbsp;hello](https://manish-portfolio-sepia.vercel.app/hello) | My email, LinkedIn and GitHub |
 
 **🛡️ Built right:** a privacy check blocks pay figures, currency amounts, inbox counts and private names before every build. Lighthouse on mobile scores 100 for accessibility and best practices in both themes, and all text passes WCAG AA contrast.
-
-<p align="center"><img src="assets/pebble.svg" width="72" alt="Pebble, the stone mascot"></p>
 
 **Ollie's 12 moods.** Each mood changes the drawing on the site:
 
