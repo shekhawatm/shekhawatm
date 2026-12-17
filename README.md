@@ -100,31 +100,33 @@ The extensions and tricks I reach for every day, on top of the tools above.
 
 ### 🌐 My portfolio
 
-> **A hiring notebook you can skim in two minutes.** Cartoons, live tools, real numbers, zero fluff.<br>
+> **One calm site you can skim in two minutes.** Real numbers, live tools, zero fluff.<br>
 > **[Open the site →](https://manish-portfolio-sepia.vercel.app)** · press **⌘K** to jump anywhere · press **C** to grab my email
 
-**✨ What makes it fun**
+**✨ What it feels like**
 
-- 📓 **Notebook vibes:** one reading column between dashed guides on every page, serif titles, pastel picture cards and handwritten notes. Light first, dark when you want it.
-- 🧑‍🎨 **Characters everywhere:** two cartoon stickers you can peel off and carry around, a full-body sticker in every page header, and a taped sticky note and a signature to finish.
-- 🎛️ **Live, not screenshots:** the work cards show the actual tools, a candidate board moves a card every few seconds, and the tools board lets you drag all 22 tools around.
-- 🛩️ **Little toys:** a paper plane flies when you copy my email, a pencil you can throw, and optional sound and snow.
-- 🦉 **Ollie the owl:** keeps you company in the corner, with 12 moods to tap through.
+- 📐 **One page template:** every page shares one reading column, the same side rails, dividers and footer, and simple rows instead of boxes. Light first, dark when you want it.
+- 🎯 **Each thing said once:** tools are described only on Built, roles only on Journey, quotes only on Praise. Home is a short preview of each.
+- 🎛️ **Live, not screenshots:** the work previews show the actual tools, the candidate board moves a card every few seconds, and an optional board lets you drag all 22 tools around.
+- 🛩️ **Small, quiet motion:** a paper plane flies when you copy my email, sections rise in gently, and everything stays still with reduced motion on.
+- 🪨 **Pebble and Ollie:** Pebble, a calm little stone, breathes above the footer on every page, and Ollie the owl lives in the Off the clock card with 12 moods.
+
+<p align="center"><img src="assets/pebble.svg" width="72" alt="Pebble, the calm stone mascot"></p>
 
 **🗺️ Quick tour**
 
 | Page | What you'll find |
 |---|---|
-| 🏠&nbsp;[Home](https://manish-portfolio-sepia.vercel.app) | Intro, six live tool cards, every company, proof numbers, kind words, notes and my stack |
-| 🧭&nbsp;[Journey](https://manish-portfolio-sepia.vercel.app/journey) | 6 companies, 16 milestones, 4 off-sites, 11 teams built and 30+ countries |
-| 🧰&nbsp;[Built](https://manish-portfolio-sepia.vercel.app/built) | All 22 tools on a board you can drag around, then a clean two-column list |
+| 🏠&nbsp;[Home](https://manish-portfolio-sepia.vercel.app) | Intro, three tool previews, every company, proof numbers and three kind words |
+| 🧭&nbsp;[Journey](https://manish-portfolio-sepia.vercel.app/journey) | 6 companies and their roles, a changelog of firsts, 4 off-sites, 11 teams built and 30+ countries |
+| 🧰&nbsp;[Built](https://manish-portfolio-sepia.vercel.app/built) | All 22 tools in one list by category, the stack behind them, and an optional drag-around board |
 | 📐&nbsp;[Approach](https://manish-portfolio-sepia.vercel.app/approach) | The five rules I hire by and the nine ways I work |
 | 🏆&nbsp;[Praise](https://manish-portfolio-sepia.vercel.app/praise) | Five Fireflies.ai awards, twelve recommendations and certifications |
-| 👋&nbsp;[Say&nbsp;hello](https://manish-portfolio-sepia.vercel.app/hello) | My email, LinkedIn and GitHub |
+| 👋&nbsp;[Say&nbsp;hello](https://manish-portfolio-sepia.vercel.app/hello) | My email, LinkedIn, GitHub, and Off the clock with Ollie |
 
 **🛡️ Built right:** a privacy check blocks pay figures, currency amounts, inbox counts and private names before every build. Lighthouse on mobile scores 100 for accessibility and best practices in both themes, and all text passes WCAG AA contrast.
 
-**Ollie's 12 moods.** Each mood changes the drawing on the site:
+**Ollie's 12 moods.** Tap his card on Say hello to see each one:
 
 <table align="center">
   <tr>
