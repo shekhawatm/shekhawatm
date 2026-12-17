@@ -102,15 +102,16 @@ The extensions and tricks I reach for every day, on top of the tools above.
 
 A calm, clean site about hiring, people ops and the tools I build, made to be skimmed in two minutes (the **Website** button at the top). ⌘K jumps to any page or section.
 
-- 🎨 **Calm by design.** A white page (near-black in dark mode), near-black text, one grey and one coral-red accent, which the M site mark shares. Green only for status, company logos in their own colours, one card style, crisp neutral icons, plenty of white space and quiet motion. The footer groups its links into Explore and Connect instead of repeating the top bar.
-- 🏠 **A short home page.** The first screen is the headline, three quick facts on one line, two buttons and a slow loop of the real logos of companies I've hired for. Then three proof numbers with their sources, all six companies on one timeline with their logos, or initials where there is none (Fireflies.ai's five roles fold into a dropdown), a live candidate board where one card moves a stage every few seconds, the tools, three quotes and a way to say hello.
-- 📱 **Easy on phones and tablets.** A small menu at the top right opens every page and Say hello, with big tap targets, keyboard support and Esc to close.
+- 🎨 **Calm by design.** Light first: a near-white page (near-black in dark mode), near-black text, one grey and one coral-red accent used only for links and the main button, which the M site mark shares. Three text sizes, two weights, one narrow reading column, one card style, plenty of white space and quiet motion. Green only for status, company logos in their own colours.
+- 🏠 **One page to skim.** A top bar with Work, Notes, About and Contact. A short hero (what I do, what I'm doing now, one **Get in touch** button), six picture-led cards of my tools with a live candidate board, three proof numbers with their sources, three quotes and the logo strip, a short about, my five latest dated notes and a contact block. Press **C** anywhere to copy my email.
+- 📚 **Deeper pages stay.** Journey, Built, Approach, Praise and Say hello are linked from each section, the ⌘K menu and the footer, which groups them into Explore and Connect and shows my local time.
+- 📱 **Easy on phones and tablets.** Below tablet width the four links move into a small menu with big tap targets, keyboard support and Esc to close; the work cards and quotes become swipe rows.
 - 🦉 **One mascot, Ollie the owl:** sits in the side margin on wide screens and reacts as you scroll and click, and can be minimised. On smaller screens it lives in the footer, so it never covers text.
 - 🧭 **[Journey page](https://manish-portfolio-sepia.vercel.app/journey).** Slim chips at the top (6 companies, 16 milestones, 4 off-sites, 11 teams built, 30+ countries) jump to each section. Every company on one timeline, a changelog by year with a year filter, off-sites, teams, and the countries hired in as flag pills in four region groups.
 - 🧰 **[Built](https://manish-portfolio-sepia.vercel.app/built) and [Approach](https://manish-portfolio-sepia.vercel.app/approach).** Built sorts 22 tools, each listed once, into four categories, with filter chips and counts at the top, four product previews and one card per category for the rest. Approach sets out the five rules I hire by, the automations behind rule three and the nine ways I work.
 - 🏆 **[Praise page](https://manish-portfolio-sepia.vercel.app/praise).** Five Fireflies.ai award cards and a shelf of all five from 2021 to 2025, earlier wins, twelve recommendations with a theme tag and the key line in bold above the full quote, and certifications.
 - 🔒 **A privacy check runs before every build** and blocks pay figures, currency amounts, inbox counts and private names, so nothing internal can ship by accident.
-- ⚡ **Lighthouse on mobile** scores 94–100 for performance and 100 for accessibility and best practices, in both themes, and text passes WCAG AA contrast.
+- ⚡ **Lighthouse on mobile** scores 91–100 for performance and 100 for accessibility and best practices, in both themes, and text passes WCAG AA contrast.
 
 **Ollie's 12 moods.** Each mood changes the drawing on the site:
 
