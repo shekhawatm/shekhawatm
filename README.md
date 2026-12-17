@@ -100,22 +100,16 @@ The extensions and tricks I reach for every day, on top of the tools above.
 
 ### 🌐 My portfolio
 
-<table>
-  <tr>
-    <td width="96" align="center"><img src="assets/pebble.svg" width="72" alt="Pebble, the site's calm stone mascot"></td>
-    <td>
-      <b>One calm site you can skim in two minutes.</b> Real numbers, live tools, zero fluff.<br>
-      <a href="https://manish-portfolio-sepia.vercel.app"><b>Open the site →</b></a> · press <b>⌘K</b> to jump anywhere · press <b>C</b> to grab my email
-    </td>
-  </tr>
-</table>
+> **A hiring notebook you can skim in two minutes.** Cartoons, live tools, real numbers, zero fluff.<br>
+> **[Open the site →](https://manish-portfolio-sepia.vercel.app)** · press **⌘K** to jump anywhere · press **C** to grab my email
 
-**✨ What it feels like**
+**✨ What makes it fun**
 
-- 🧱 **One layout everywhere:** a single reading column between dashed lines, the same rails, dividers, dock and footer on every page. Light first, dark when you want it.
-- 🔤 **Quiet type:** Newsreader for titles, Geist for reading, one accent colour and plenty of air.
-- 🛩️ **A paper plane:** click my email or copy it, and a little plane flies off the button.
-- 🪨 **Pebble:** a calm stone that sits above the footer, breathes slowly and watches the plane go. **Ollie the owl** lives in his own card with 12 moods.
+- 📓 **Notebook vibes:** one reading column between dashed guides on every page, serif titles, pastel picture cards and handwritten notes. Light first, dark when you want it.
+- 🧑‍🎨 **Characters everywhere:** my cartoon waves from every page header, tap it on Home and it flips to reveal Ollie, and a taped sticky note and a signature finish the page.
+- 🎛️ **Live, not screenshots:** the work cards show the actual tools, a candidate board moves a card every few seconds, and the tools board lets you drag all 22 tools around.
+- 🛩️ **A paper plane:** click or copy my email and a little plane flies off the button.
+- 🦉 **Ollie and Pebble:** Ollie keeps you company with 12 moods, and Pebble the stone breathes quietly above the footer and watches the plane go.
 
 **🗺️ Quick tour**
 
@@ -123,16 +117,16 @@ The extensions and tricks I reach for every day, on top of the tools above.
 |---|---|
 | 🏠&nbsp;[Home](https://manish-portfolio-sepia.vercel.app) | Intro, six live tool cards, every company, proof numbers, kind words, notes and my stack |
 | 🧭&nbsp;[Journey](https://manish-portfolio-sepia.vercel.app/journey) | 6 companies, 16 milestones, 4 off-sites, 11 teams built and 30+ countries |
-| 🧰&nbsp;[Built](https://manish-portfolio-sepia.vercel.app/built) | All 22 tools in two clean columns, plus a board you can drag around |
+| 🧰&nbsp;[Built](https://manish-portfolio-sepia.vercel.app/built) | All 22 tools on a board you can drag around, then a clean two-column list |
 | 📐&nbsp;[Approach](https://manish-portfolio-sepia.vercel.app/approach) | The five rules I hire by and the nine ways I work |
 | 🏆&nbsp;[Praise](https://manish-portfolio-sepia.vercel.app/praise) | Five Fireflies.ai awards, twelve recommendations and certifications |
 | 👋&nbsp;[Say&nbsp;hello](https://manish-portfolio-sepia.vercel.app/hello) | My email, LinkedIn and GitHub |
 
 **🛡️ Built right:** a privacy check blocks pay figures, currency amounts, inbox counts and private names before every build. Lighthouse on mobile scores 100 for accessibility and best practices in both themes, and all text passes WCAG AA contrast.
 
-<details>
-<summary><b>🦉 Meet Ollie's 12 moods</b></summary>
-<br>
+<p align="center"><img src="assets/pebble.svg" width="72" alt="Pebble, the stone mascot"></p>
+
+**Ollie's 12 moods.** Each mood changes the drawing on the site:
 
 <table align="center">
   <tr>
@@ -154,8 +148,6 @@ The extensions and tricks I reach for every day, on top of the tools above.
     <td align="center"><img src="assets/ollie/cool.svg" width="64" alt="Ollie the owl, cool"><br><sub>😎 cool</sub></td>
   </tr>
 </table>
-
-</details>
 
 ### 🧪 Daily stack
 
