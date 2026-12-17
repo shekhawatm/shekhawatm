@@ -3,7 +3,7 @@
 # Hi, I'm Manish 👋
 
 **Head of Recruiting & Culture at [Fireflies.ai](https://fireflies.ai)** · I build hiring engines.<br>
-10+ years building lean, global teams from the first hire, now with Claude and AI agents doing the busywork.<br>
+10+ years building lean, global teams from the first hire, now with AI agents like Claude and Devin doing the busywork.<br>
 💬 Happy to talk hiring, people ops or AI agents for recruiting.
 
 [![Website](https://img.shields.io/badge/Website-Visit-111111?style=flat-square&logo=vercel&logoColor=white)](https://manish-portfolio-sepia.vercel.app/)
@@ -39,7 +39,7 @@
 
 ### 🛠️ What I build
 
-I add tools before headcount. Every tool here is built with Claude and AI agents, runs my team's day-to-day work and is listed once, in four groups. **[See them all on the site →](https://manish-portfolio-sepia.vercel.app/built)**
+I add tools before headcount. Every tool here is built with Claude, Devin and other AI agents, shipped on Vercel, runs my team's day-to-day work and is listed once, in four groups. **[See them all on the site →](https://manish-portfolio-sepia.vercel.app/built)**
 
 #### 🆓 Free to try
 
@@ -100,18 +100,30 @@ The extensions and tricks I reach for every day, on top of the tools above.
 
 ### 🌐 My portfolio
 
-A calm, clean site about hiring, people ops and the tools I build, made to be skimmed in two minutes (the **Website** button at the top). ⌘K jumps to any page or section.
+> **A hiring notebook you can skim in two minutes.** Cartoons, live tools, real numbers, zero fluff.<br>
+> **[Open the site →](https://manish-portfolio-sepia.vercel.app)** · press **⌘K** to jump anywhere · press **C** to grab my email
 
-- 🎨 **Calm by design.** Light first: a near-white page (near-black in dark mode), near-black text, one grey and one coral-red accent used only for links and the main button, which the M site mark shares. Three text sizes, two weights, one narrow reading column, one card style, plenty of white space and quiet motion. Green only for status, company logos in their own colours.
-- 🏠 **One page to skim.** A top bar with Work, Notes, About and Contact. A short hero (what I do, what I'm doing now, one **Get in touch** button), six picture-led cards of my tools with a live candidate board, three proof numbers with their sources, three quotes and the logo strip, a short about, my five latest dated notes and a contact block. Press **C** anywhere to copy my email.
-- 📚 **Deeper pages stay.** Journey, Built, Approach, Praise and Say hello are linked from each section, the ⌘K menu and the footer, which groups them into Explore and Connect and shows my local time.
-- 📱 **Easy on phones and tablets.** Below tablet width the four links move into a small menu with big tap targets, keyboard support and Esc to close; the work cards and quotes become swipe rows.
-- 🦉 **One mascot, Ollie the owl:** sits in the side margin on wide screens and reacts as you scroll and click, and can be minimised. On smaller screens it lives in the footer, so it never covers text.
-- 🧭 **[Journey page](https://manish-portfolio-sepia.vercel.app/journey).** Slim chips at the top (6 companies, 16 milestones, 4 off-sites, 11 teams built, 30+ countries) jump to each section. Every company on one timeline, a changelog by year with a year filter, off-sites, teams, and the countries hired in as flag pills in four region groups.
-- 🧰 **[Built](https://manish-portfolio-sepia.vercel.app/built) and [Approach](https://manish-portfolio-sepia.vercel.app/approach).** Built sorts 22 tools, each listed once, into four categories, with filter chips and counts at the top, four product previews and one card per category for the rest. Approach sets out the five rules I hire by, the automations behind rule three and the nine ways I work.
-- 🏆 **[Praise page](https://manish-portfolio-sepia.vercel.app/praise).** Five Fireflies.ai award cards and a shelf of all five from 2021 to 2025, earlier wins, twelve recommendations with a theme tag and the key line in bold above the full quote, and certifications.
-- 🔒 **A privacy check runs before every build** and blocks pay figures, currency amounts, inbox counts and private names, so nothing internal can ship by accident.
-- ⚡ **Lighthouse on mobile** scores 91–100 for performance and 100 for accessibility and best practices, in both themes, and text passes WCAG AA contrast.
+**✨ What makes it fun**
+
+- 📓 **Notebook vibes:** one narrow column between dashed guides, serif titles, pastel picture cards and a warm glow. Light first, dark when you want it.
+- 🧑‍🎨 **Characters everywhere:** tap my cartoon and it flips to reveal Ollie, with handwritten notes, a taped sticky note and a signature to finish.
+- 🎛️ **Live, not screenshots:** the work cards show the actual tools, and a candidate board moves a card every few seconds.
+- 🧭 **A floating dock:** every page, search and the theme switch, sitting at the bottom of the screen. On phones it folds into a Menu.
+- 🦉 **Ollie the owl:** reacts as you scroll, and every tap shows one of his 12 moods.
+
+**🗺️ Quick tour**
+
+| Page | What you'll find |
+|---|---|
+| 🏠 [Home](https://manish-portfolio-sepia.vercel.app) | Intro, six live tool cards, every company on one list, proof numbers with sources, quotes, latest notes, my **Stack** and a big *"Let's build your team?"* |
+| 🧭 [Journey](https://manish-portfolio-sepia.vercel.app/journey) | 6 companies, 16 milestones, 4 off-sites, 11 teams built and 30+ countries, with a changelog you can filter by year |
+| 🧰 [Built](https://manish-portfolio-sepia.vercel.app/built) | 22 tools in four groups, with filter chips and four product previews |
+| 📐 [Approach](https://manish-portfolio-sepia.vercel.app/approach) | The five rules I hire by and the nine ways I work |
+| 🏆 [Praise](https://manish-portfolio-sepia.vercel.app/praise) | Five Fireflies.ai awards, twelve recommendations and certifications |
+
+**🧱 Built and shipped with:** Claude and Devin to build · Vercel, GitHub, Next.js, React and TypeScript to ship · Slack, Gem, Wellfound and Calamari to run.
+
+**🛡️ Built right:** a privacy check blocks pay figures, currency amounts, inbox counts and private names before every build. Lighthouse on mobile scores 91–100 for performance and 100 for accessibility and best practices in both themes, and all text passes WCAG AA contrast.
 
 **Ollie's 12 moods.** Each mood changes the drawing on the site:
 
@@ -148,3 +160,9 @@ A calm, clean site about hiring, people ops and the tools I build, made to be sk
 ![Steady](https://img.shields.io/badge/Steady-0F766E?style=flat-square)
 ![Shortcut](https://img.shields.io/badge/Shortcut-2F6FDB?style=flat-square&logo=shortcut&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-111111?style=flat-square&logo=vercel&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Wellfound](https://img.shields.io/badge/Wellfound-EC4A4A?style=flat-square)
+![Calamari](https://img.shields.io/badge/Calamari-0E9F6E?style=flat-square)
