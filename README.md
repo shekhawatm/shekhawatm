@@ -16,9 +16,9 @@
 
 ### 📊 Measured, not claimed
 
-- **94% offer acceptance**, up from 66% in 2021
-- **98% of candidates rate us 4.5 or higher** out of 5 in our candidate survey
-- **33% faster time-to-hire** after rebuilding how we hire
+- **94% offer acceptance** in 2026 so far, up from 66% in 2021 (source: LinkedIn)
+- **98% of candidates rate us 4.5 or higher** out of 5 (candidate experience survey)
+- **33% faster time-to-hire** after rebuilding the hiring process end to end
 
 ### 🏢 Hired for and alongside teams at
 
@@ -35,35 +35,56 @@
   <img src="assets/logos/visa.svg" height="40" alt="Visa" title="Visa">
 </p>
 
-<p align="center"><img src="https://img.shields.io/badge/%2B-a%20lot%20of%20startups%20along%20the%20way-7E3AF2?style=flat-square" alt="Plus a lot of startups along the way"></p>
+<p align="center"><img src="https://img.shields.io/badge/%2B-a%20lot%20of%20startups%20along%20the%20way-111111?style=flat-square" alt="Plus a lot of startups along the way"></p>
 
 ### 🛠️ What I build
 
-I add tools before headcount. Everything here is built with Claude and AI agents and runs my team's day-to-day work.
+I add tools before headcount. Every tool here is built with Claude and AI agents, runs my team's day-to-day work and is listed once, in four groups. **[See them all on the site →](https://manish-portfolio-sepia.vercel.app/built)**
 
-#### 🔒 Internal tools (for my team)
+#### 🆓 Free to try
 
-- 🧭 **Hiring pipeline tracker**: every open role ranked by priority, with each candidate's stage and next step. A Claude agent refreshes it every morning.
-- 📈 **HR team tracker**: work and automation review for the HR team. Encrypted, with a Slack sign-in for leadership.
-- 📮 **Assignment tracker**: every take-home assignment in one place: who to chase today, what's overdue and which submissions are waiting on our feedback. Refreshed from Gmail and Gem.
-- 🔥 **Campfire live tracker**: every new hire's reviews, check-ins, feedback and shipped work in one view.
-- 🧰 **Sourcing Hub**: one workspace from the first search to the leadership report, synced with Slack, Notion, Gmail and Gem. Private to my team.
-- 🤖 **Manish People Ops Bot**: a Slack bot built with Devin that answers the team's routine people-ops questions. In testing with leadership.
+No sign-in, and nothing leaves your browser. Built with React and TypeScript.
 
-#### ⚙️ Also running behind the scenes
-
-- 🎯 **Hiring:** candidate board · outreach agent · playbook generator
-- 🤝 **People ops:** payroll tracker · comp calculator · performance and bonus tool · self-updating org chart · onboarding kit
-- ⏰ **Automations:** morning digest · Gmail triage · Gem applicant screening · #hiring-recs screening bot · review reminders · pipeline audits
-
-#### 🆓 Free tools
-
-No sign-in, built with React and TypeScript.
-
-- **[X-Ray Finder](https://xray-finder.vercel.app)** · [⭐ repo](https://github.com/shekhawatm/xray-finder): find the people others miss, with one precise Google search across 16 networks.
-- **[Boolean Stringer](https://boolean-search-stringer.vercel.app)** · [⭐ repo](https://github.com/shekhawatm/boolean-search-stringer): every search string for a role, in one go.
+- **[X-Ray Finder](https://xray-finder.vercel.app)** · [⭐ repo](https://github.com/shekhawatm/xray-finder): one precise Google X-ray search for LinkedIn, GitHub, Dribbble and 13 more networks.
+- **[Boolean Search Stringer](https://boolean-search-stringer.vercel.app)** · [⭐ repo](https://github.com/shekhawatm/boolean-search-stringer): every Boolean search string for a role, built at once and ready to open in Google, LinkedIn and GitHub.
 
 ⭐ If either one saves you time, a star on GitHub helps other recruiters find it.
+
+#### 🎯 Recruiting
+
+- **Live candidate board:** a real-time board hiring managers check instead of asking for updates.
+- **Hiring pipeline tracker:** every open role ranked by priority, refreshed each morning by a Claude agent.
+- **Referrals screening bot:** replies to each new application or referral in its Slack thread with fit, reason and next step.
+- **Candidate assignment tracker:** every take-home assignment, its due date and reminders, refreshed each weekday.
+- **Playbooks in minutes:** role kits and hiring guides generated with Claude.
+
+#### 🔎 Sourcing
+
+The two free tools above, plus:
+
+- **Search-string builder:** turns a job description into ready-to-use search strings for every network, explained in plain English.
+- **Sourcing hub and calculator:** a sourcing hub, plus a compensation calculator anyone can use, no tech skills needed.
+- **Personal outreach at scale:** notes written from each person's own work, with automatic reminders on quiet threads.
+
+#### 🤝 People Ops
+
+- **Trial tracker:** every new-hire trial and its reviews, in one live view.
+- **Live payroll tracker:** one view of pay, contracts and invoices that flags issues before payday.
+- **Manish People Ops Bot:** a private Slack bot, built with Devin, that answers the team's people-ops questions.
+- **Team performance tracker:** private and encrypted, with a Slack sign-in for leadership.
+- **Time off in Slack:** compared Slack-first time-off tools, then rolled out Calamari, so people request leave, managers approve and everyone sees balances without leaving Slack.
+- **Performance and bonus tool:** enter appraisals and bonuses directly, no spreadsheet reconciling.
+- **Self-updating org chart:** joiners, leavers and managers kept in sync from one master sheet.
+- **Warm-start onboarding kit:** welcome messages before day one, then check-ins at week one and month one.
+
+#### ⚙️ Automation
+
+These draft and I approve, so nothing sends on its own.
+
+- **Daily screening report:** built each weekday from Gem, Wellfound and the calendar, then saved as a Slack draft for review.
+- **Gem screening agent:** scores new applicants against each role's rubric every morning and drafts intro or decline emails. Rejects wait for my approval.
+- **Inbox priority bot:** sorts new mail into P1, P2 and P3 every two hours, drafts replies and pings me only for P1.
+- **Handover playbook:** everything the team needs to keep hiring and payroll moving while I'm away.
 
 ### 🧲 My sourcing toolkit
 
@@ -81,8 +102,8 @@ The extensions and tricks I reach for every day, on top of the tools above.
 
 A calm, clean site about hiring, people ops and the tools I build, made to be skimmed in two minutes (the **Website** button at the top). ⌘K jumps to any page or section.
 
-- 🎨 **Calm by design.** A white page (near-black in dark mode), near-black text, one grey and one coral accent. Green only for status, company logos in their own colours, one card style, plenty of white space and quiet motion.
-- 🏠 **A short home page.** The first screen is the headline, three quick facts on one line, two buttons and a slow loop of the real logos of companies I've hired for. Then three proof numbers with their sources, all six companies on one timeline (Fireflies.ai's five roles fold into a dropdown), a live candidate board where one card moves a stage every few seconds, the tools, three quotes and a way to say hello.
+- 🎨 **Calm by design.** A white page (near-black in dark mode), near-black text, one grey and one coral-red accent, which the M site mark shares. Green only for status, company logos in their own colours, one card style, crisp neutral icons, plenty of white space and quiet motion. The footer groups its links into Explore and Connect instead of repeating the top bar.
+- 🏠 **A short home page.** The first screen is the headline, three quick facts on one line, two buttons and a slow loop of the real logos of companies I've hired for. Then three proof numbers with their sources, all six companies on one timeline with their logos, or initials where there is none (Fireflies.ai's five roles fold into a dropdown), a live candidate board where one card moves a stage every few seconds, the tools, three quotes and a way to say hello.
 - 📱 **Easy on phones and tablets.** A small menu at the top right opens every page and Say hello, with big tap targets, keyboard support and Esc to close.
 - 🦉 **One mascot, Ollie the owl:** sits in the side margin on wide screens and reacts as you scroll and click, and can be minimised. On smaller screens it lives in the footer, so it never covers text.
 - 🧭 **[Journey page](https://manish-portfolio-sepia.vercel.app/journey).** Slim chips at the top (6 companies, 16 milestones, 4 off-sites, 11 teams built, 30+ countries) jump to each section. Every company on one timeline, a changelog by year with a year filter, off-sites, teams, and the countries hired in as flag pills in four region groups.
@@ -91,7 +112,7 @@ A calm, clean site about hiring, people ops and the tools I build, made to be sk
 - 🔒 **A privacy check runs before every build** and blocks pay figures, currency amounts, inbox counts and private names, so nothing internal can ship by accident.
 - ⚡ **Lighthouse on mobile** scores 94–100 for performance and 100 for accessibility and best practices, in both themes, and text passes WCAG AA contrast.
 
-**Ollie's 12 moods**, each with the emoji it shows on the site:
+**Ollie's 12 moods.** Each mood changes the drawing on the site:
 
 <table align="center">
   <tr>
