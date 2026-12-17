@@ -106,9 +106,9 @@ The extensions and tricks I reach for every day, on top of the tools above.
 **✨ What makes it fun**
 
 - 📓 **Notebook vibes:** one reading column between dashed guides on every page, serif titles, pastel picture cards and handwritten notes. Light first, dark when you want it.
-- 🧑‍🎨 **Characters everywhere:** my cartoon waves from every page header, tap it on Home and it flips to reveal Ollie, and a taped sticky note and a signature finish the page.
+- 🧑‍🎨 **Characters everywhere:** two cartoon stickers you can peel off and carry around, a full-body sticker in every page header, and a taped sticky note and a signature to finish.
 - 🎛️ **Live, not screenshots:** the work cards show the actual tools, a candidate board moves a card every few seconds, and the tools board lets you drag all 22 tools around.
-- 🛩️ **A paper plane:** click or copy my email and a little plane flies off the button.
+- 🛩️ **Little toys:** a paper plane flies when you copy my email, a pencil you can throw, and optional sound and snow.
 - 🦉 **Ollie the owl:** keeps you company in the corner, with 12 moods to tap through.
 
 **🗺️ Quick tour**
