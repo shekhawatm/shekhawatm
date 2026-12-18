@@ -118,7 +118,7 @@ The extensions and tricks I reach for every day, on top of the tools above.
 | Page | What you'll find |
 |---|---|
 | 🏠&nbsp;[Home](https://manish-portfolio-sepia.vercel.app) | Intro, three tool previews, every company, proof numbers and three kind words |
-| 🧭&nbsp;[Journey](https://manish-portfolio-sepia.vercel.app/journey) | 6 companies and their roles, a changelog of firsts, 4 off-sites, 11 teams built and 30+ countries |
+| 🧭&nbsp;[Journey](https://manish-portfolio-sepia.vercel.app/journey) | 6 companies and their roles, a changelog of firsts, 4 international off-sites, 15 teams built and 30+ countries |
 | 🧰&nbsp;[Built](https://manish-portfolio-sepia.vercel.app/built) | All 22 tools in one list by category, the stack behind them, and an optional drag-around board |
 | 📐&nbsp;[Approach](https://manish-portfolio-sepia.vercel.app/approach) | The five rules I hire by and the nine ways I work |
 | 🏆&nbsp;[Praise](https://manish-portfolio-sepia.vercel.app/praise) | Five Fireflies.ai awards, twelve recommendations and certifications |
