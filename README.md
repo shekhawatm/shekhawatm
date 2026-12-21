@@ -100,7 +100,7 @@ The extensions and tricks I reach for every day, on top of the tools above.
 
 ### 🌐 My portfolio
 
-> **One calm site you can skim in two minutes.** Real numbers, live tools, zero fluff.<br>
+> **One warm site you can skim in two minutes.** Real numbers, live tools, zero fluff.<br>
 > **[Open the site →](https://manish-portfolio-sepia.vercel.app)** · press **⌘K** to jump anywhere · press **C** to grab my email
 
 **✨ What it feels like**
@@ -108,10 +108,9 @@ The extensions and tricks I reach for every day, on top of the tools above.
 - 📐 **One page template:** every page shares one reading column, the same side rails, dividers and footer, and simple rows instead of boxes. Light first, dark when you want it.
 - 🎯 **Each thing said once:** tools are described only on Built, roles only on Journey, quotes only on Praise. Home is a short preview of each.
 - 🎛️ **Live, not screenshots:** the work previews show the actual tools, the candidate board moves a card every few seconds, and an optional board lets you drag all 22 tools around.
-- 🛩️ **Small, quiet motion:** a paper plane flies when you copy my email, sections rise in gently, and everything stays still with reduced motion on.
-- 🪨 **Pebble and Ollie:** Pebble, a calm little stone, breathes above the footer on every page, and Ollie the owl lives in the Off the clock card with 12 moods.
-
-<p align="center"><img src="assets/pebble.svg" width="72" alt="Pebble, the calm stone mascot"></p>
+- 🎨 **Warm and colourful:** one warm background on every page, real company logos and country flags, and bright icon tiles.
+- 🛩️ **Small, friendly motion:** numbers count up, a paper plane flies when you copy my email, sections rise in gently, and everything stays still with reduced motion on.
+- ❄️ **Little extras:** the gear menu turns on falling snow or soft click sounds, and Ollie the owl lives in the Off the clock card with 12 moods.
 
 **🗺️ Quick tour**
 
