@@ -41,13 +41,13 @@ I add tools before headcount. **[See them all →](https://manish-portfolio-sepi
 No sign-in, and nothing leaves your browser. If one saves you time, a star helps other recruiters find it.
 
 <p align="center">
-  <a href="https://xray-finder.vercel.app"><img src="assets/cards/x-ray-finder.svg" width="410" alt="Open X-Ray Finder: one precise Google X-ray search for LinkedIn, GitHub, Dribbble and 13 more networks"></a>
-  <a href="https://boolean-search-stringer.vercel.app"><img src="assets/cards/boolean-search-stringer.svg" width="410" alt="Open Boolean Search Stringer: every Boolean search string for a role, built at once"></a>
+  <a href="https://xray-finder.vercel.app"><img src="assets/cards/tool-x-ray-finder.svg" width="410" alt="Open X-Ray Finder: one precise Google X-ray search for LinkedIn, GitHub, Dribbble and 13 more networks"></a>
+  <a href="https://boolean-search-stringer.vercel.app"><img src="assets/cards/tool-boolean-stringer.svg" width="410" alt="Open Boolean Search Stringer: every Boolean search string for a role, built at once"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/shekhawatm/xray-finder"><img src="https://img.shields.io/badge/%E2%98%85%20Star-X--Ray%20Finder-E3B341?style=flat-square" alt="Star X-Ray Finder on GitHub"></a>
-  <a href="https://github.com/shekhawatm/boolean-search-stringer"><img src="https://img.shields.io/badge/%E2%98%85%20Star-Boolean%20Search%20Stringer-E3B341?style=flat-square" alt="Star Boolean Search Stringer on GitHub"></a>
+  <a href="https://github.com/shekhawatm/xray-finder"><img src="https://img.shields.io/badge/%E2%98%85%20Star-X--Ray%20Finder-C2371F?style=flat-square" alt="Star X-Ray Finder on GitHub"></a>
+  <a href="https://github.com/shekhawatm/boolean-search-stringer"><img src="https://img.shields.io/badge/%E2%98%85%20Star-Boolean%20Search%20Stringer-C2371F?style=flat-square" alt="Star Boolean Search Stringer on GitHub"></a>
 </p>
 
 #### 🔒 Built for my team
