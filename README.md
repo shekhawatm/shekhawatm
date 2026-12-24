@@ -1,17 +1,27 @@
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/cards/hero-phone.svg">
-  <img src="assets/cards/hero-desktop.svg" width="100%" alt="Manish Shekhawat. Head of Recruiting &amp; Culture at Fireflies.ai since 2020. I build hiring engines: lean, global teams from the first hire, with AI agents doing the busywork. 94% offer acceptance in 2026 so far. 98% of candidates rate us 4.5+ out of 5. 33% faster time-to-hire with a new process.">
-</picture>
-
 <div align="center">
 
-💬 10+ years in hiring. Happy to talk recruiting, people ops or AI agents.
+# Hi, I'm Manish 👋
+
+**Head of Recruiting & Culture at [Fireflies.ai](https://fireflies.ai)** · I build hiring engines.<br>
+10+ years building lean, global teams from the first hire, now with AI agents like Claude and Devin doing the busywork.<br>
+💬 Happy to talk hiring, people ops or AI agents for recruiting.
 
 [![Website](https://img.shields.io/badge/Website-Visit-111111?style=flat-square&logo=vercel&logoColor=white)](https://manish-portfolio-sepia.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manishshekhawatradar/)
 [![Email](https://img.shields.io/badge/Email-Say%20hi-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:shekhawatm57@gmail.com)
 
 </div>
+
+---
+
+<h3 align="center">📊 Measured, not claimed</h3>
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/cards/results-phone.svg">
+    <img src="assets/cards/results-desktop.svg" width="820" alt="94% offer acceptance in 2026 so far. 98% of candidates rate us 4.5+ out of 5. 33% faster time-to-hire with a new process.">
+  </picture>
+</p>
 
 <h3 align="center">🏢 Hired for and alongside teams at</h3>
 
@@ -41,13 +51,13 @@ I add tools before headcount. **[See them all →](https://manish-portfolio-sepi
 No sign-in, and nothing leaves your browser. If one saves you time, a star helps other recruiters find it.
 
 <p align="center">
-  <a href="https://xray-finder.vercel.app"><img src="assets/cards/tool-x-ray-finder.svg" width="410" alt="Open X-Ray Finder: one precise Google X-ray search for LinkedIn, GitHub, Dribbble and 13 more networks"></a>
-  <a href="https://boolean-search-stringer.vercel.app"><img src="assets/cards/tool-boolean-stringer.svg" width="410" alt="Open Boolean Search Stringer: every Boolean search string for a role, built at once"></a>
+  <a href="https://xray-finder.vercel.app"><img src="assets/cards/x-ray-finder.svg" width="410" alt="Open X-Ray Finder: one precise Google X-ray search for LinkedIn, GitHub, Dribbble and 13 more networks"></a>
+  <a href="https://boolean-search-stringer.vercel.app"><img src="assets/cards/boolean-search-stringer.svg" width="410" alt="Open Boolean Search Stringer: every Boolean search string for a role, built at once"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/shekhawatm/xray-finder"><img src="https://img.shields.io/badge/%E2%98%85%20Star-X--Ray%20Finder-C2371F?style=flat-square" alt="Star X-Ray Finder on GitHub"></a>
-  <a href="https://github.com/shekhawatm/boolean-search-stringer"><img src="https://img.shields.io/badge/%E2%98%85%20Star-Boolean%20Search%20Stringer-C2371F?style=flat-square" alt="Star Boolean Search Stringer on GitHub"></a>
+  <a href="https://github.com/shekhawatm/xray-finder"><img src="https://img.shields.io/badge/%E2%98%85%20Star-X--Ray%20Finder-E3B341?style=flat-square" alt="Star X-Ray Finder on GitHub"></a>
+  <a href="https://github.com/shekhawatm/boolean-search-stringer"><img src="https://img.shields.io/badge/%E2%98%85%20Star-Boolean%20Search%20Stringer-E3B341?style=flat-square" alt="Star Boolean Search Stringer on GitHub"></a>
 </p>
 
 #### 🔒 Built for my team
