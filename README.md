@@ -51,8 +51,8 @@ I add tools before headcount. **[See them all →](https://manish-portfolio-sepi
 No sign-in, and nothing leaves your browser. If one saves you time, a star helps other recruiters find it.
 
 <p align="center">
-  <a href="https://xray-finder.vercel.app"><img src="assets/cards/x-ray-finder.svg" width="410" alt="Open X-Ray Finder: one precise Google X-ray search for LinkedIn, GitHub, Dribbble and 13 more networks"></a>
-  <a href="https://boolean-search-stringer.vercel.app"><img src="assets/cards/boolean-search-stringer.svg" width="410" alt="Open Boolean Search Stringer: every Boolean search string for a role, built at once"></a>
+  <a href="https://xray-finder.vercel.app"><img src="assets/cards/tool-x-ray-white.svg" width="410" alt="Open X-Ray Finder: one precise Google X-ray search for LinkedIn, GitHub, Dribbble and 13 more networks"></a>
+  <a href="https://boolean-search-stringer.vercel.app"><img src="assets/cards/tool-boolean-white.svg" width="410" alt="Open Boolean Search Stringer: every Boolean search string for a role, built at once"></a>
 </p>
 
 <p align="center">
