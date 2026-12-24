@@ -1,4 +1,4 @@
-<div align="center">
+<div>
 
 # Hi, I'm Manish 👋
 
@@ -14,18 +14,18 @@
 
 ---
 
-<h3 align="center">📊 Measured, not claimed</h3>
+<h3>📊 Measured, not claimed</h3>
 
-<p align="center">
+<p>
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/cards/results-compact-phone.svg">
-    <img src="assets/cards/results-compact.svg" width="824" alt="94% offer acceptance in 2026 so far. 98% of candidates rate us 4.5+ out of 5. 33% faster time-to-hire with a new process.">
+    <source media="(max-width: 600px)" srcset="assets/cards/results-left-phone.svg">
+    <img src="assets/cards/results-left.svg" width="812" alt="94% offer acceptance in 2026 so far. 98% of candidates rate us 4.5+ out of 5. 33% faster time-to-hire with a new process.">
   </picture>
 </p>
 
-<h3 align="center">🏢 Hired for and alongside teams at</h3>
+<h3>🏢 Hired for and alongside teams at</h3>
 
-<p align="center">
+<p>
   <img src="assets/logos/tile-fireflies.svg" height="40" alt="Fireflies.ai" title="Fireflies.ai">&nbsp;
   <img src="assets/logos/tile-pesto.svg" height="40" alt="Pesto Tech" title="Pesto Tech">&nbsp;
   <img src="assets/logos/tile-oyo.svg" height="40" alt="OYO" title="OYO">&nbsp;
@@ -38,26 +38,26 @@
   <img src="assets/logos/tile-visa.svg" height="40" alt="Visa" title="Visa">
 </p>
 
-<p align="center"><sub>plus a lot of startups along the way</sub></p>
+<p><sub>plus a lot of startups along the way</sub></p>
 
 ---
 
-<h3 align="center">🛠️ What I build</h3>
+<h3>🛠️ What I build</h3>
 
-<p align="center">I add tools before headcount. <b><a href="https://manish-portfolio-sepia.vercel.app/built">See them all →</a></b></p>
+<p>I add tools before headcount. <b><a href="https://manish-portfolio-sepia.vercel.app/built">See them all →</a></b></p>
 
-<h3 align="center">🆓 Free to try</h3>
+<h3>🆓 Free to try</h3>
 
-<p align="center">No sign-in, and nothing leaves your browser. Useful? <a href="https://github.com/shekhawatm?tab=repositories">Leave a star</a>.</p>
+<p>No sign-in, and nothing leaves your browser. Useful? <a href="https://github.com/shekhawatm?tab=repositories">Leave a star</a>.</p>
 
-<p align="center">
-  <a href="https://xray-finder.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/cards/xray-compact-phone.svg"><img src="assets/cards/xray-compact.svg" width="410" alt="Open X-Ray Finder: one Google search across 16 networks"></picture></a>
-  <a href="https://boolean-search-stringer.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/cards/boolean-compact-phone.svg"><img src="assets/cards/boolean-compact.svg" width="410" alt="Open Boolean Search Stringer: every search string for a role, at once"></picture></a>
+<p>
+  <a href="https://xray-finder.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/cards/xray-left-phone.svg"><img src="assets/cards/xray-left.svg" width="272" alt="Open X-Ray Finder: one Google search across 16 networks"></picture></a>
+  <a href="https://boolean-search-stringer.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/cards/boolean-left-phone.svg"><img src="assets/cards/boolean-left.svg" width="272" alt="Open Boolean Search Stringer: every search string for a role, at once"></picture></a>
 </p>
 
-<h3 align="center">🔒 Built for my team</h3>
+<h3>🔒 Built for my team</h3>
 
-<p align="center">Private tools. Click a group to open it.</p>
+<p>Private tools. Click a group to open it.</p>
 
 <details>
 <summary>🎯 <b>Recruiting</b> · 5 tools</summary>
@@ -104,7 +104,7 @@ These draft and I approve, so nothing sends on its own.
 
 </details>
 
-<h3 align="center">🧲 My sourcing toolkit</h3>
+<h3>🧲 My sourcing toolkit</h3>
 
 <details>
 <summary>Extensions, email finders and search tricks I use every day</summary>
@@ -118,9 +118,9 @@ These draft and I approve, so nothing sends on its own.
 
 </details>
 
-<h3 align="center">🧪 Daily stack</h3>
+<h3>🧪 Daily stack</h3>
 
-<div align="center">
+<div>
 
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white)
