@@ -18,9 +18,9 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="280"><h3>94%</h3><b>Offer acceptance</b><br><sub>2026 so far, up from 66% in 2021</sub></td>
-    <td align="center" width="280"><h3>98%</h3><b>Candidates rate us 4.5+ out of 5</b><br><sub>Candidate experience survey</sub></td>
-    <td align="center" width="280"><h3>33%</h3><b>Faster time-to-hire</b><br><sub>After rebuilding hiring end to end</sub></td>
+    <td align="center" width="280"><br><img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/2705.svg" width="36" alt=""><h3>94%</h3><b>Offer acceptance</b><br><sub>2026 so far, up from 66% in 2021</sub></td>
+    <td align="center" width="280"><br><img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/2b50.svg" width="36" alt=""><h3>98%</h3><b>Candidates rate us 4.5+ out of 5</b><br><sub>Candidate experience survey</sub></td>
+    <td align="center" width="280"><br><img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f680.svg" width="36" alt=""><h3>33%</h3><b>Faster time-to-hire</b><br><sub>After rebuilding hiring end to end</sub></td>
   </tr>
 </table>
 
