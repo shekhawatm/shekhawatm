@@ -18,8 +18,8 @@
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/cards/card-results-phone.svg">
-    <img src="assets/cards/card-results.svg" width="824" alt="94% offer acceptance in 2026 so far. 98% of candidates rate us 4.5+ out of 5. 33% faster time-to-hire with a new process.">
+    <source media="(max-width: 600px)" srcset="assets/cards/results-compact-phone.svg">
+    <img src="assets/cards/results-compact.svg" width="824" alt="94% offer acceptance in 2026 so far. 98% of candidates rate us 4.5+ out of 5. 33% faster time-to-hire with a new process.">
   </picture>
 </p>
 
@@ -48,21 +48,16 @@
 
 <h3 align="center">🆓 Free to try</h3>
 
-<p align="center">No sign-in, and nothing leaves your browser. If one saves you time, a star helps other recruiters find it.</p>
+<p align="center">No sign-in, and nothing leaves your browser. Useful? <a href="https://github.com/shekhawatm?tab=repositories">Leave a star</a>.</p>
 
 <p align="center">
-  <a href="https://xray-finder.vercel.app"><img src="assets/cards/card-x-ray.svg" width="410" alt="Open X-Ray Finder: one precise Google X-ray search for LinkedIn, GitHub, Dribbble and 13 more networks"></a>
-  <a href="https://boolean-search-stringer.vercel.app"><img src="assets/cards/card-boolean.svg" width="410" alt="Open Boolean Search Stringer: every Boolean search string for a role, built at once"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/shekhawatm/xray-finder"><img src="https://img.shields.io/badge/%E2%98%85%20Star-X--Ray%20Finder-C2371F?style=flat-square" alt="Star X-Ray Finder on GitHub"></a>
-  <a href="https://github.com/shekhawatm/boolean-search-stringer"><img src="https://img.shields.io/badge/%E2%98%85%20Star-Boolean%20Search%20Stringer-C2371F?style=flat-square" alt="Star Boolean Search Stringer on GitHub"></a>
+  <a href="https://xray-finder.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/cards/xray-compact-phone.svg"><img src="assets/cards/xray-compact.svg" width="410" alt="Open X-Ray Finder: one Google search across 16 networks"></picture></a>
+  <a href="https://boolean-search-stringer.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/cards/boolean-compact-phone.svg"><img src="assets/cards/boolean-compact.svg" width="410" alt="Open Boolean Search Stringer: every search string for a role, at once"></picture></a>
 </p>
 
 <h3 align="center">🔒 Built for my team</h3>
 
-<p align="center">Private tools, grouped by what they do. Click a group to open it.</p>
+<p align="center">Private tools. Click a group to open it.</p>
 
 <details>
 <summary>🎯 <b>Recruiting</b> · 5 tools</summary>
@@ -76,7 +71,7 @@
 </details>
 
 <details>
-<summary>🔎 <b>Sourcing</b> · 2 tools</summary>
+<summary>🧭 <b>Sourcing</b> · 2 tools</summary>
 
 - **Sourcing hub:** one workspace for every open role, plus a compensation calculator anyone can use, no tech skills needed.
 - **Personal outreach at scale:** notes written from each person's own work, with automatic reminders on quiet threads.
