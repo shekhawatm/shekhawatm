@@ -18,51 +18,51 @@
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/cards/results-phone.svg">
-    <img src="assets/cards/results-desktop.svg" width="820" alt="94% offer acceptance in 2026 so far. 98% of candidates rate us 4.5+ out of 5. 33% faster time-to-hire with a new process.">
+    <source media="(max-width: 600px)" srcset="assets/cards/card-results-phone.svg">
+    <img src="assets/cards/card-results.svg" width="824" alt="94% offer acceptance in 2026 so far. 98% of candidates rate us 4.5+ out of 5. 33% faster time-to-hire with a new process.">
   </picture>
 </p>
 
 <h3 align="center">🏢 Hired for and alongside teams at</h3>
 
 <p align="center">
-  <img src="assets/logos/fireflies.svg" height="40" alt="Fireflies.ai" title="Fireflies.ai">&nbsp;
-  <img src="assets/logos/pesto.svg" height="40" alt="Pesto Tech" title="Pesto Tech">&nbsp;
-  <img src="assets/logos/oyo.svg" height="40" alt="OYO" title="OYO">&nbsp;
-  <img src="assets/logos/amazon.svg" height="40" alt="Amazon" title="Amazon">&nbsp;
-  <img src="assets/logos/flipkart.svg" height="40" alt="Flipkart" title="Flipkart">&nbsp;
-  <img src="assets/logos/uber.svg" height="40" alt="Uber" title="Uber">&nbsp;
-  <img src="assets/logos/swiggy.svg" height="40" alt="Swiggy" title="Swiggy">&nbsp;
-  <img src="assets/logos/walmart.svg" height="40" alt="Walmart Labs" title="Walmart Labs">&nbsp;
-  <img src="assets/logos/myntra.svg" height="40" alt="Myntra" title="Myntra">&nbsp;
-  <img src="assets/logos/visa.svg" height="40" alt="Visa" title="Visa">
+  <img src="assets/logos/tile-fireflies.svg" height="40" alt="Fireflies.ai" title="Fireflies.ai">&nbsp;
+  <img src="assets/logos/tile-pesto.svg" height="40" alt="Pesto Tech" title="Pesto Tech">&nbsp;
+  <img src="assets/logos/tile-oyo.svg" height="40" alt="OYO" title="OYO">&nbsp;
+  <img src="assets/logos/tile-amazon.svg" height="40" alt="Amazon" title="Amazon">&nbsp;
+  <img src="assets/logos/tile-flipkart.svg" height="40" alt="Flipkart" title="Flipkart">&nbsp;
+  <img src="assets/logos/tile-uber.svg" height="40" alt="Uber" title="Uber">&nbsp;
+  <img src="assets/logos/tile-swiggy.svg" height="40" alt="Swiggy" title="Swiggy">&nbsp;
+  <img src="assets/logos/tile-walmart.svg" height="40" alt="Walmart Labs" title="Walmart Labs">&nbsp;
+  <img src="assets/logos/tile-myntra.svg" height="40" alt="Myntra" title="Myntra">&nbsp;
+  <img src="assets/logos/tile-visa.svg" height="40" alt="Visa" title="Visa">
 </p>
 
 <p align="center"><sub>plus a lot of startups along the way</sub></p>
 
 ---
 
-### 🛠️ What I build
+<h3 align="center">🛠️ What I build</h3>
 
-I add tools before headcount. **[See them all →](https://manish-portfolio-sepia.vercel.app/built)**
+<p align="center">I add tools before headcount. <b><a href="https://manish-portfolio-sepia.vercel.app/built">See them all →</a></b></p>
 
-#### 🆓 Free to try
+<h3 align="center">🆓 Free to try</h3>
 
-No sign-in, and nothing leaves your browser. If one saves you time, a star helps other recruiters find it.
+<p align="center">No sign-in, and nothing leaves your browser. If one saves you time, a star helps other recruiters find it.</p>
 
 <p align="center">
-  <a href="https://xray-finder.vercel.app"><img src="assets/cards/tool-x-ray-white.svg" width="410" alt="Open X-Ray Finder: one precise Google X-ray search for LinkedIn, GitHub, Dribbble and 13 more networks"></a>
-  <a href="https://boolean-search-stringer.vercel.app"><img src="assets/cards/tool-boolean-white.svg" width="410" alt="Open Boolean Search Stringer: every Boolean search string for a role, built at once"></a>
+  <a href="https://xray-finder.vercel.app"><img src="assets/cards/card-x-ray.svg" width="410" alt="Open X-Ray Finder: one precise Google X-ray search for LinkedIn, GitHub, Dribbble and 13 more networks"></a>
+  <a href="https://boolean-search-stringer.vercel.app"><img src="assets/cards/card-boolean.svg" width="410" alt="Open Boolean Search Stringer: every Boolean search string for a role, built at once"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/shekhawatm/xray-finder"><img src="https://img.shields.io/badge/%E2%98%85%20Star-X--Ray%20Finder-E3B341?style=flat-square" alt="Star X-Ray Finder on GitHub"></a>
-  <a href="https://github.com/shekhawatm/boolean-search-stringer"><img src="https://img.shields.io/badge/%E2%98%85%20Star-Boolean%20Search%20Stringer-E3B341?style=flat-square" alt="Star Boolean Search Stringer on GitHub"></a>
+  <a href="https://github.com/shekhawatm/xray-finder"><img src="https://img.shields.io/badge/%E2%98%85%20Star-X--Ray%20Finder-C2371F?style=flat-square" alt="Star X-Ray Finder on GitHub"></a>
+  <a href="https://github.com/shekhawatm/boolean-search-stringer"><img src="https://img.shields.io/badge/%E2%98%85%20Star-Boolean%20Search%20Stringer-C2371F?style=flat-square" alt="Star Boolean Search Stringer on GitHub"></a>
 </p>
 
-#### 🔒 Built for my team
+<h3 align="center">🔒 Built for my team</h3>
 
-Private tools, grouped by what they do. Click a group to open it.
+<p align="center">Private tools, grouped by what they do. Click a group to open it.</p>
 
 <details>
 <summary>🎯 <b>Recruiting</b> · 5 tools</summary>
@@ -109,7 +109,7 @@ These draft and I approve, so nothing sends on its own.
 
 </details>
 
-### 🧲 My sourcing toolkit
+<h3 align="center">🧲 My sourcing toolkit</h3>
 
 <details>
 <summary>Extensions, email finders and search tricks I use every day</summary>
@@ -123,7 +123,9 @@ These draft and I approve, so nothing sends on its own.
 
 </details>
 
-### 🧪 Daily stack
+<h3 align="center">🧪 Daily stack</h3>
+
+<div align="center">
 
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white)
@@ -141,3 +143,5 @@ These draft and I approve, so nothing sends on its own.
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Wellfound](https://img.shields.io/badge/Wellfound-EC4A4A?style=flat-square)
 ![Calamari](https://img.shields.io/badge/Calamari-0E9F6E?style=flat-square)
+
+</div>
