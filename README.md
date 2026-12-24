@@ -14,13 +14,17 @@
 
 ---
 
-### 📊 Measured, not claimed
+<h3 align="center">📊 Measured, not claimed</h3>
 
-- **94% offer acceptance** in 2026 so far, up from 66% in 2021
-- **98% of candidates rate us 4.5 or higher** out of 5 (candidate experience survey)
-- **33% faster time-to-hire** after rebuilding the hiring process end to end
+<table align="center">
+  <tr>
+    <td align="center" width="280"><h3>94%</h3><b>Offer acceptance</b><br><sub>2026 so far, up from 66% in 2021</sub></td>
+    <td align="center" width="280"><h3>98%</h3><b>Candidates rate us 4.5+ out of 5</b><br><sub>Candidate experience survey</sub></td>
+    <td align="center" width="280"><h3>33%</h3><b>Faster time-to-hire</b><br><sub>After rebuilding hiring end to end</sub></td>
+  </tr>
+</table>
 
-### 🏢 Hired for and alongside teams at
+<h3 align="center">🏢 Hired for and alongside teams at</h3>
 
 <p align="center">
   <img src="assets/logos/fireflies.svg" height="40" alt="Fireflies.ai" title="Fireflies.ai">&nbsp;
@@ -35,7 +39,9 @@
   <img src="assets/logos/visa.svg" height="40" alt="Visa" title="Visa">
 </p>
 
-<p align="center"><img src="https://img.shields.io/badge/%2B-a%20lot%20of%20startups%20along%20the%20way-111111?style=flat-square" alt="Plus a lot of startups along the way"></p>
+<p align="center"><sub>plus a lot of startups along the way</sub></p>
+
+---
 
 ### 🛠️ What I build
 
@@ -43,12 +49,24 @@ I add tools before headcount. **[See them all →](https://manish-portfolio-sepi
 
 #### 🆓 Free to try
 
-No sign-in, and nothing leaves your browser.
+No sign-in, and nothing leaves your browser. If one saves you time, a star helps other recruiters find it.
 
-- **[X-Ray Finder](https://xray-finder.vercel.app)** · [repo](https://github.com/shekhawatm/xray-finder): one precise Google X-ray search for LinkedIn, GitHub, Dribbble and 13 more networks.
-- **[Boolean Search Stringer](https://boolean-search-stringer.vercel.app)** · [repo](https://github.com/shekhawatm/boolean-search-stringer): every Boolean search string for a role, built at once and ready to open in Google, LinkedIn and GitHub.
-
-⭐ If either one saves you time, a star on GitHub helps other recruiters find it.
+<table>
+  <tr>
+    <td width="420" valign="top">
+      <h4>🔎 X-Ray Finder</h4>
+      <p>One precise Google X-ray search for LinkedIn, GitHub, Dribbble and 13 more networks.</p>
+      <a href="https://xray-finder.vercel.app"><img src="https://img.shields.io/badge/Open%20the%20tool-111111?style=flat-square" alt="Open X-Ray Finder"></a>
+      <a href="https://github.com/shekhawatm/xray-finder"><img src="https://img.shields.io/badge/%E2%98%85%20Star%20on%20GitHub-E3B341?style=flat-square" alt="Star X-Ray Finder on GitHub"></a>
+    </td>
+    <td width="420" valign="top">
+      <h4>🧩 Boolean Search Stringer</h4>
+      <p>Every Boolean search string for a role, built at once and ready to open in Google, LinkedIn and GitHub.</p>
+      <a href="https://boolean-search-stringer.vercel.app"><img src="https://img.shields.io/badge/Open%20the%20tool-111111?style=flat-square" alt="Open Boolean Search Stringer"></a>
+      <a href="https://github.com/shekhawatm/boolean-search-stringer"><img src="https://img.shields.io/badge/%E2%98%85%20Star%20on%20GitHub-E3B341?style=flat-square" alt="Star Boolean Search Stringer on GitHub"></a>
+    </td>
+  </tr>
+</table>
 
 #### 🔒 Built for my team
 
