@@ -16,7 +16,7 @@
 
 ### 📊 Measured, not claimed
 
-- **94% offer acceptance** in 2026 so far, up from 66% in 2021 (source: LinkedIn)
+- **94% offer acceptance** in 2026 so far, up from 66% in 2021
 - **98% of candidates rate us 4.5 or higher** out of 5 (candidate experience survey)
 - **33% faster time-to-hire** after rebuilding the hiring process end to end
 
@@ -39,7 +39,7 @@
 
 ### 🛠️ What I build
 
-I add tools before headcount. Every tool here is built with Claude, Devin and other AI agents, shipped on Vercel, and runs my team's day-to-day work. Each is listed once. **[See them all on the site →](https://manish-portfolio-sepia.vercel.app/built)**
+I add tools before headcount, built with AI agents like Claude and Devin. **[See them all →](https://manish-portfolio-sepia.vercel.app/built)**
 
 #### 🆓 Free to try
 
@@ -50,7 +50,12 @@ No sign-in, and nothing leaves your browser. Built with React and TypeScript.
 
 ⭐ If either one saves you time, a star on GitHub helps other recruiters find it.
 
-#### 🎯 Recruiting
+#### 🔒 Built for my team
+
+Private tools, grouped by what they do. Click a group to open it.
+
+<details>
+<summary>🎯 <b>Recruiting</b> · 5 tools</summary>
 
 - **Live candidate board:** a real-time board hiring managers check instead of asking for updates.
 - **Hiring pipeline tracker:** every open role ranked by priority, refreshed each morning by a Claude agent.
@@ -58,15 +63,19 @@ No sign-in, and nothing leaves your browser. Built with React and TypeScript.
 - **Candidate assignment tracker:** every take-home assignment, its due date and reminders, refreshed each weekday.
 - **Playbooks in minutes:** role kits and hiring guides generated with Claude.
 
-#### 🔎 Sourcing
+</details>
 
-The two free tools above, plus:
+<details>
+<summary>🔎 <b>Sourcing</b> · 3 tools</summary>
 
 - **Search-string builder:** turns a job description into ready-to-use search strings for every network, explained in plain English.
 - **Sourcing hub and calculator:** a sourcing hub, plus a compensation calculator anyone can use, no tech skills needed.
 - **Personal outreach at scale:** notes written from each person's own work, with automatic reminders on quiet threads.
 
-#### 🤝 People Ops
+</details>
+
+<details>
+<summary>🤝 <b>People Ops</b> · 8 tools</summary>
 
 - **Trial tracker:** every new-hire trial and its reviews, in one live view.
 - **Live payroll tracker:** one view of pay, contracts and invoices that flags issues before payday.
@@ -77,7 +86,10 @@ The two free tools above, plus:
 - **Self-updating org chart:** joiners, leavers and managers kept in sync from one master sheet.
 - **Warm-start onboarding kit:** welcome messages before day one, then check-ins at week one and month one.
 
-#### ⚙️ Automation
+</details>
+
+<details>
+<summary>⚙️ <b>Automation</b> · 4 tools</summary>
 
 These draft and I approve, so nothing sends on its own.
 
@@ -86,9 +98,12 @@ These draft and I approve, so nothing sends on its own.
 - **Inbox priority bot:** sorts new mail into P1, P2 and P3 every two hours, drafts replies and pings me only for P1.
 - **Handover playbook:** everything the team needs to keep hiring and payroll moving while I'm away.
 
+</details>
+
 ### 🧲 My sourcing toolkit
 
-The extensions and tricks I reach for every day, on top of the tools above.
+<details>
+<summary>Extensions, email finders and search tricks I use every day</summary>
 
 - 🧩 **Chrome extensions:** ContactOut · Lusha · SignalHire · Apollo.io · Dux-Soup
 - 📧 **Email finders:** Hunter.io · RocketReach · Wiza · Kendo · Snov.io
@@ -98,34 +113,14 @@ The extensions and tricks I reach for every day, on top of the tools above.
   - **Developer sourcing** on GitHub, Stack Overflow and Kaggle
   - **LinkedIn Recruiter tricks:** saved searches, spotlights and smart filters
 
+</details>
+
 ### 🌐 My portfolio
 
-> **One warm site you can skim in two minutes.** Real numbers, live tools, zero fluff.<br>
-> **[Open the site →](https://manish-portfolio-sepia.vercel.app)** · press **⌘K** to jump anywhere · press **C** to grab my email
+My career journey, the tools I build, how I hire and what people say. **[Open the site →](https://manish-portfolio-sepia.vercel.app/)** Press **⌘K** to jump anywhere or **C** to copy my email.
 
-**✨ What it feels like**
-
-- 📐 **One page template:** every page shares one reading column, the same side rails, dividers and footer, and simple rows instead of boxes. Light first, dark when you want it.
-- 🎯 **Each thing said once:** tools are described only on Built, roles only on Journey, quotes only on Praise. Home is a short preview of each.
-- 🎛️ **Live, not screenshots:** the work previews show the actual tools, the candidate board moves a card every few seconds, and an optional board lets you drag all 22 tools around.
-- 🎨 **Warm and colourful:** one warm background on every page, real company logos and country flags, and bright icon tiles.
-- 🛩️ **Small, friendly motion:** numbers count up, a paper plane flies when you copy my email, sections rise in gently, and everything stays still with reduced motion on.
-- ❄️ **Little extras:** the gear menu turns on falling snow or soft click sounds, and Ollie the owl lives in the Off the clock card with 12 moods.
-
-**🗺️ Quick tour**
-
-| Page | What you'll find |
-|---|---|
-| 🏠&nbsp;[Home](https://manish-portfolio-sepia.vercel.app) | Intro, three tool previews, every company, proof numbers and three kind words |
-| 🧭&nbsp;[Journey](https://manish-portfolio-sepia.vercel.app/journey) | 6 companies and their roles, a changelog of firsts, 4 international off-sites, 15 teams built and 30+ countries |
-| 🧰&nbsp;[Built](https://manish-portfolio-sepia.vercel.app/built) | All 22 tools in one list by category, the stack behind them, and an optional drag-around board |
-| 📐&nbsp;[Approach](https://manish-portfolio-sepia.vercel.app/approach) | The five rules I hire by and the nine ways I work |
-| 🏆&nbsp;[Praise](https://manish-portfolio-sepia.vercel.app/praise) | Five Fireflies.ai awards, twelve recommendations and certifications |
-| 👋&nbsp;[Say&nbsp;hello](https://manish-portfolio-sepia.vercel.app/hello) | My email, LinkedIn, GitHub, and Off the clock with Ollie |
-
-**🛡️ Built right:** a privacy check blocks pay figures, currency amounts, inbox counts and private names before every build. Lighthouse on mobile scores 100 for accessibility and best practices in both themes, and all text passes WCAG AA contrast.
-
-**Ollie's 12 moods.** Tap his card on Say hello to see each one:
+<details>
+<summary>🦉 Meet Ollie the owl and his 12 moods</summary>
 
 <table align="center">
   <tr>
@@ -147,6 +142,8 @@ The extensions and tricks I reach for every day, on top of the tools above.
     <td align="center"><img src="assets/ollie/cool.svg" width="64" alt="Ollie the owl, cool"><br><sub>😎 cool</sub></td>
   </tr>
 </table>
+
+</details>
 
 ### 🧪 Daily stack
 
