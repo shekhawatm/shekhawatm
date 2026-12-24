@@ -39,14 +39,14 @@
 
 ### 🛠️ What I build
 
-I add tools before headcount, built with AI agents like Claude and Devin. **[See them all →](https://manish-portfolio-sepia.vercel.app/built)**
+I add tools before headcount. **[See them all →](https://manish-portfolio-sepia.vercel.app/built)**
 
 #### 🆓 Free to try
 
-No sign-in, and nothing leaves your browser. Built with React and TypeScript.
+No sign-in, and nothing leaves your browser.
 
-- **[X-Ray Finder](https://xray-finder.vercel.app)** · [⭐ repo](https://github.com/shekhawatm/xray-finder): one precise Google X-ray search for LinkedIn, GitHub, Dribbble and 13 more networks.
-- **[Boolean Search Stringer](https://boolean-search-stringer.vercel.app)** · [⭐ repo](https://github.com/shekhawatm/boolean-search-stringer): every Boolean search string for a role, built at once and ready to open in Google, LinkedIn and GitHub.
+- **[X-Ray Finder](https://xray-finder.vercel.app)** · [repo](https://github.com/shekhawatm/xray-finder): one precise Google X-ray search for LinkedIn, GitHub, Dribbble and 13 more networks.
+- **[Boolean Search Stringer](https://boolean-search-stringer.vercel.app)** · [repo](https://github.com/shekhawatm/boolean-search-stringer): every Boolean search string for a role, built at once and ready to open in Google, LinkedIn and GitHub.
 
 ⭐ If either one saves you time, a star on GitHub helps other recruiters find it.
 
@@ -66,10 +66,9 @@ Private tools, grouped by what they do. Click a group to open it.
 </details>
 
 <details>
-<summary>🔎 <b>Sourcing</b> · 3 tools</summary>
+<summary>🔎 <b>Sourcing</b> · 2 tools</summary>
 
-- **Search-string builder:** turns a job description into ready-to-use search strings for every network, explained in plain English.
-- **Sourcing hub and calculator:** a sourcing hub, plus a compensation calculator anyone can use, no tech skills needed.
+- **Sourcing hub:** one workspace for every open role, plus a compensation calculator anyone can use, no tech skills needed.
 - **Personal outreach at scale:** notes written from each person's own work, with automatic reminders on quiet threads.
 
 </details>
@@ -79,8 +78,8 @@ Private tools, grouped by what they do. Click a group to open it.
 
 - **Trial tracker:** every new-hire trial and its reviews, in one live view.
 - **Live payroll tracker:** one view of pay, contracts and invoices that flags issues before payday.
-- **Manish People Ops Bot:** a private Slack bot, built with Devin, that answers the team's people-ops questions.
-- **Team performance tracker:** private and encrypted, with a Slack sign-in for leadership.
+- **Manish People Ops Bot:** a Slack bot, built with Devin, that answers the team's people-ops questions.
+- **Team performance tracker:** encrypted, with a Slack sign-in for leadership.
 - **Time off in Slack:** compared Slack-first time-off tools, then rolled out Calamari, so people request leave, managers approve and everyone sees balances without leaving Slack.
 - **Performance and bonus tool:** enter appraisals and bonuses directly, no spreadsheet reconciling.
 - **Self-updating org chart:** joiners, leavers and managers kept in sync from one master sheet.
@@ -109,18 +108,13 @@ These draft and I approve, so nothing sends on its own.
 - 📧 **Email finders:** Hunter.io · RocketReach · Wiza · Kendo · Snov.io
 - 🤖 **Scrapers and sourcing platforms:** Phantombuster · SeekOut · hireEZ
 - 🔍 **Sourcing hacks:**
-  - **Google X-ray and Boolean searches**, built with my two free tools above
   - **Developer sourcing** on GitHub, Stack Overflow and Kaggle
   - **LinkedIn Recruiter tricks:** saved searches, spotlights and smart filters
 
 </details>
 
-### 🌐 My portfolio
-
-My career journey, the tools I build, how I hire and what people say. **[Open the site →](https://manish-portfolio-sepia.vercel.app/)** Press **⌘K** to jump anywhere or **C** to copy my email.
-
 <details>
-<summary>🦉 Meet Ollie the owl and his 12 moods</summary>
+<summary>🦉 Meet Ollie, the owl on my website, and his 12 moods</summary>
 
 <table align="center">
   <tr>
