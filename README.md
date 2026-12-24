@@ -113,32 +113,6 @@ These draft and I approve, so nothing sends on its own.
 
 </details>
 
-<details>
-<summary>🦉 Meet Ollie, the owl on my website, and his 12 moods</summary>
-
-<table align="center">
-  <tr>
-    <td align="center"><img src="assets/ollie/happy.svg" width="64" alt="Ollie the owl, happy"><br><sub>😊 happy</sub></td>
-    <td align="center"><img src="assets/ollie/excited.svg" width="64" alt="Ollie the owl, excited"><br><sub>🤩 excited</sub></td>
-    <td align="center"><img src="assets/ollie/wink.svg" width="64" alt="Ollie the owl, wink"><br><sub>😉 wink</sub></td>
-    <td align="center"><img src="assets/ollie/love.svg" width="64" alt="Ollie the owl, love"><br><sub>😍 love</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="assets/ollie/shocked.svg" width="64" alt="Ollie the owl, shocked"><br><sub>😮 shocked</sub></td>
-    <td align="center"><img src="assets/ollie/sleepy.svg" width="64" alt="Ollie the owl, sleepy"><br><sub>😴 sleepy</sub></td>
-    <td align="center"><img src="assets/ollie/thinking.svg" width="64" alt="Ollie the owl, thinking"><br><sub>🤔 thinking</sub></td>
-    <td align="center"><img src="assets/ollie/proud.svg" width="64" alt="Ollie the owl, proud"><br><sub>🥳 proud</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="assets/ollie/dizzy.svg" width="64" alt="Ollie the owl, dizzy"><br><sub>😵‍💫 dizzy</sub></td>
-    <td align="center"><img src="assets/ollie/curious.svg" width="64" alt="Ollie the owl, curious"><br><sub>🧐 curious</sub></td>
-    <td align="center"><img src="assets/ollie/laughing.svg" width="64" alt="Ollie the owl, laughing"><br><sub>😂 laughing</sub></td>
-    <td align="center"><img src="assets/ollie/cool.svg" width="64" alt="Ollie the owl, cool"><br><sub>😎 cool</sub></td>
-  </tr>
-</table>
-
-</details>
-
 ### 🧪 Daily stack
 
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
