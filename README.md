@@ -1,26 +1,17 @@
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/cards/hero-phone.svg">
+  <img src="assets/cards/hero-desktop.svg" width="100%" alt="Manish Shekhawat. Head of Recruiting &amp; Culture at Fireflies.ai since 2020. I build hiring engines: lean, global teams from the first hire, with AI agents doing the busywork. 94% offer acceptance in 2026 so far. 98% of candidates rate us 4.5+ out of 5. 33% faster time-to-hire with a new process.">
+</picture>
+
 <div align="center">
 
-# Hi, I'm Manish 👋
-
-**Head of Recruiting & Culture at [Fireflies.ai](https://fireflies.ai)** · I build hiring engines.<br>
-10+ years building lean, global teams from the first hire, now with AI agents like Claude and Devin doing the busywork.<br>
-💬 Happy to talk hiring, people ops or AI agents for recruiting.
+💬 10+ years in hiring. Happy to talk recruiting, people ops or AI agents.
 
 [![Website](https://img.shields.io/badge/Website-Visit-111111?style=flat-square&logo=vercel&logoColor=white)](https://manish-portfolio-sepia.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manishshekhawatradar/)
 [![Email](https://img.shields.io/badge/Email-Say%20hi-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:shekhawatm57@gmail.com)
 
 </div>
-
----
-
-<h3 align="center">📊 Measured, not claimed</h3>
-
-<p align="center">
-  <img src="assets/cards/offer-acceptance-light.svg" width="270" alt="94% offer acceptance in 2026 so far, up from 66% in 2021">
-  <img src="assets/cards/candidate-rating-light.svg" width="270" alt="98% of candidates rate us 4.5+ out of 5, from our candidate experience survey">
-  <img src="assets/cards/time-to-hire-light.svg" width="270" alt="33% faster time-to-hire after rebuilding hiring end to end">
-</p>
 
 <h3 align="center">🏢 Hired for and alongside teams at</h3>
 
