@@ -17,9 +17,9 @@
 <h3 align="center">📊 Measured, not claimed</h3>
 
 <p align="center">
-  <img src="assets/cards/offer-acceptance.svg" width="270" alt="94% offer acceptance in 2026 so far, up from 66% in 2021">
-  <img src="assets/cards/candidate-rating.svg" width="270" alt="98% of candidates rate us 4.5+ out of 5, from our candidate experience survey">
-  <img src="assets/cards/time-to-hire.svg" width="270" alt="33% faster time-to-hire after rebuilding hiring end to end">
+  <img src="assets/cards/offer-acceptance-light.svg" width="270" alt="94% offer acceptance in 2026 so far, up from 66% in 2021">
+  <img src="assets/cards/candidate-rating-light.svg" width="270" alt="98% of candidates rate us 4.5+ out of 5, from our candidate experience survey">
+  <img src="assets/cards/time-to-hire-light.svg" width="270" alt="33% faster time-to-hire after rebuilding hiring end to end">
 </p>
 
 <h3 align="center">🏢 Hired for and alongside teams at</h3>
