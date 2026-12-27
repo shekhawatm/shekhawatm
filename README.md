@@ -11,16 +11,6 @@
 
 </div>
 
-<h3 align="center">📊 Measured, not claimed</h3>
-
-<table align="center">
-  <tr>
-    <td align="center" width="280"><h3>94%</h3>Offer acceptance</td>
-    <td align="center" width="280"><h3>98%</h3>Candidates rate us 4.5+ out of 5</td>
-    <td align="center" width="280"><h3>33%</h3>Faster time-to-hire</td>
-  </tr>
-</table>
-
 <h3 align="center">🏢 Hired for and alongside teams at</h3>
 
 <p align="center">
@@ -38,48 +28,72 @@
 
 <h3 align="center">🛠️ What I build</h3>
 
+<p align="center">I add tools before headcount. Click a group to open it. <b><a href="https://manish-portfolio-sepia.vercel.app/built">See them all →</a></b></p>
+
 <table align="center">
   <tr>
-    <th width="210">🎯 Recruiting</th>
-    <th width="210">🧭 Sourcing</th>
-    <th width="210">🤝 People Ops</th>
-    <th width="210">⚙️ Automation</th>
-  </tr>
-  <tr>
-    <td valign="top">
-      📋 Candidate board<br>
-      📊 Pipeline<br>
-      🤝 Referrals bot<br>
-      📝 Assignments<br>
-      📖 Playbooks
+    <td valign="top" width="210">
+      <details>
+        <summary>🎯 <b>Recruiting</b> · 5</summary>
+        <br>
+        📋 <b>Candidate board</b><br>Live hiring status, no need to ask.<br><br>
+        📊 <b>Pipeline</b><br>Every open role, ranked daily.<br><br>
+        🤝 <b>Referrals bot</b><br>Fit, reason and next step in Slack.<br><br>
+        📝 <b>Assignments</b><br>Take-home due dates and reminders.<br><br>
+        📖 <b>Playbooks</b><br>Hiring guides made with Claude.
+      </details>
     </td>
-    <td valign="top">
-      🔭 <a href="https://xray-finder.vercel.app">X-Ray Finder</a><br>
-      🧵 <a href="https://boolean-search-stringer.vercel.app">Boolean search</a><br>
-      🪄 String builder<br>
-      🧮 Sourcing hub<br>
-      💌 Outreach
+    <td valign="top" width="210">
+      <details>
+        <summary>🧭 <b>Sourcing</b> · 5</summary>
+        <br>
+        🔭 <b><a href="https://xray-finder.vercel.app">X-Ray Finder</a></b><br>One search across 16 networks.<br><br>
+        🧵 <b><a href="https://boolean-search-stringer.vercel.app">Boolean search</a></b><br>Every search string for a role.<br><br>
+        🪄 <b>String builder</b><br>Job description in, search strings out.<br><br>
+        🧮 <b>Sourcing hub</b><br>A sourcing hub with a pay calculator.<br><br>
+        💌 <b>Outreach</b><br>Personal notes with automatic reminders.
+      </details>
     </td>
-    <td valign="top">
-      ⏳ Trials<br>
-      💰 Payroll<br>
-      🤖 People Ops bot<br>
-      📈 Performance<br>
-      🌴 Time off<br>
-      🎯 Appraisals<br>
-      🌳 Org chart<br>
-      🎁 Onboarding
+    <td valign="top" width="210">
+      <details>
+        <summary>🤝 <b>People Ops</b> · 8</summary>
+        <br>
+        ⏳ <b>Trials</b><br>Every new-hire trial in one view.<br><br>
+        💰 <b>Payroll</b><br>Flags issues before payday.<br><br>
+        🤖 <b>People Ops bot</b><br>Answers people-ops questions in Slack.<br><br>
+        📈 <b>Performance</b><br>Private, for leadership.<br><br>
+        🌴 <b>Time off</b><br>Leave requests and approvals, with Calamari.<br><br>
+        🎯 <b>Appraisals</b><br>Appraisals without spreadsheets.<br><br>
+        🌳 <b>Org chart</b><br>In sync from one master sheet.<br><br>
+        🎁 <b>Onboarding</b><br>A welcome before day one, check-ins after.
+      </details>
     </td>
-    <td valign="top">
-      📰 Daily report<br>
-      💎 Screening agent<br>
-      📬 Inbox bot<br>
-      🔑 Handover
+    <td valign="top" width="210">
+      <details>
+        <summary>⚙️ <b>Automation</b> · 4</summary>
+        <br>
+        📰 <b>Daily report</b><br>A Slack draft every weekday.<br><br>
+        💎 <b>Screening agent</b><br>Scores applicants. I approve rejects.<br><br>
+        📬 <b>Inbox bot</b><br>Sorts mail and drafts replies.<br><br>
+        🔑 <b>Handover</b><br>Keeps work moving while I'm away.
+      </details>
     </td>
   </tr>
 </table>
 
-<p align="center">The two linked tools are free to try, with no sign-in. <b><a href="https://manish-portfolio-sepia.vercel.app/built">See what each one does →</a></b></p>
+<h3 align="center">🧲 My sourcing toolkit</h3>
+
+<details>
+<summary>Extensions, email finders and search tricks I use every day</summary>
+
+- 🧩 **Chrome extensions:** ContactOut · Lusha · SignalHire · Apollo.io · Dux-Soup
+- 📧 **Email finders:** Hunter.io · RocketReach · Wiza · Kendo · Snov.io
+- 🤖 **Scrapers and sourcing platforms:** Phantombuster · SeekOut · hireEZ
+- 🔍 **Sourcing hacks:**
+  - **Developer sourcing** on GitHub, Stack Overflow and Kaggle
+  - **LinkedIn Recruiter tricks:** saved searches, spotlights and smart filters
+
+</details>
 
 <h3 align="center">🧪 Daily stack</h3>
 
