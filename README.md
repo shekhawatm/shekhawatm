@@ -3,8 +3,7 @@
 # Hi, I'm Manish 👋
 
 **Head of Recruiting & Culture at [Fireflies.ai](https://fireflies.ai)** · I build hiring engines.<br>
-10+ years building lean, global teams from the first hire, now with AI agents like Claude and Devin doing the busywork.<br>
-💬 Happy to talk hiring, people ops or AI agents for recruiting.
+10+ years building lean, global teams, now with AI agents doing the busywork.
 
 [![Website](https://img.shields.io/badge/Website-Visit-111111?style=flat-square&logo=vercel&logoColor=white)](https://manish-portfolio-sepia.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manishshekhawatradar/)
@@ -12,16 +11,15 @@
 
 </div>
 
----
-
 <h3 align="center">📊 Measured, not claimed</h3>
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/cards/results-row-phone.svg">
-    <img src="assets/cards/results-row.svg" width="824" alt="94% offer acceptance in 2026 so far. 98% of candidates rate us 4.5+ out of 5. 33% faster time-to-hire with a new process.">
-  </picture>
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="280"><h3>94%</h3>Offer acceptance</td>
+    <td align="center" width="280"><h3>98%</h3>Candidates rate us 4.5+ out of 5</td>
+    <td align="center" width="280"><h3>33%</h3>Faster time-to-hire</td>
+  </tr>
+</table>
 
 <h3 align="center">🏢 Hired for and alongside teams at</h3>
 
@@ -38,85 +36,50 @@
   <img src="assets/logos/tile-visa.svg" height="40" alt="Visa" title="Visa">
 </p>
 
-<p align="center"><sub>plus a lot of startups along the way</sub></p>
-
----
-
 <h3 align="center">🛠️ What I build</h3>
 
-<p align="center">I add tools before headcount. <b><a href="https://manish-portfolio-sepia.vercel.app/built">See them all →</a></b></p>
+<table align="center">
+  <tr>
+    <th width="210">🎯 Recruiting</th>
+    <th width="210">🧭 Sourcing</th>
+    <th width="210">🤝 People Ops</th>
+    <th width="210">⚙️ Automation</th>
+  </tr>
+  <tr>
+    <td valign="top">
+      📋 Candidate board<br>
+      📊 Pipeline<br>
+      🤝 Referrals bot<br>
+      📝 Assignments<br>
+      📖 Playbooks
+    </td>
+    <td valign="top">
+      🔭 <a href="https://xray-finder.vercel.app">X-Ray Finder</a><br>
+      🧵 <a href="https://boolean-search-stringer.vercel.app">Boolean search</a><br>
+      🪄 String builder<br>
+      🧮 Sourcing hub<br>
+      💌 Outreach
+    </td>
+    <td valign="top">
+      ⏳ Trials<br>
+      💰 Payroll<br>
+      🤖 People Ops bot<br>
+      📈 Performance<br>
+      🌴 Time off<br>
+      🎯 Appraisals<br>
+      🌳 Org chart<br>
+      🎁 Onboarding
+    </td>
+    <td valign="top">
+      📰 Daily report<br>
+      💎 Screening agent<br>
+      📬 Inbox bot<br>
+      🔑 Handover
+    </td>
+  </tr>
+</table>
 
-<h3 align="center">🆓 Free to try</h3>
-
-<p align="center">No sign-in, and nothing leaves your browser. Useful? <a href="https://github.com/shekhawatm?tab=repositories">Leave a star</a>.</p>
-
-<p align="center">
-  <a href="https://xray-finder.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/cards/xray-row-phone.svg"><img src="assets/cards/xray-row.svg" width="410" alt="Open X-Ray Finder: one Google search across 16 networks"></picture></a>
-  <a href="https://boolean-search-stringer.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/cards/boolean-row-phone.svg"><img src="assets/cards/boolean-row.svg" width="410" alt="Open Boolean Search Stringer: every search string for a role, at once"></picture></a>
-</p>
-
-<h3 align="center">🔒 Built for my team</h3>
-
-<p align="center">Private tools. Click a group to open it.</p>
-
-<details>
-<summary>🎯 <b>Recruiting</b> · 5 tools</summary>
-
-- **Live candidate board:** a real-time board hiring managers check instead of asking for updates.
-- **Hiring pipeline tracker:** every open role ranked by priority, refreshed each morning by a Claude agent.
-- **Referrals screening bot:** replies to each new application or referral in its Slack thread with fit, reason and next step.
-- **Candidate assignment tracker:** every take-home assignment, its due date and reminders, refreshed each weekday.
-- **Playbooks in minutes:** role kits and hiring guides generated with Claude.
-
-</details>
-
-<details>
-<summary>🧭 <b>Sourcing</b> · 2 tools</summary>
-
-- **Sourcing hub:** one workspace for every open role, plus a compensation calculator anyone can use, no tech skills needed.
-- **Personal outreach at scale:** notes written from each person's own work, with automatic reminders on quiet threads.
-
-</details>
-
-<details>
-<summary>🤝 <b>People Ops</b> · 8 tools</summary>
-
-- **Trial tracker:** every new-hire trial and its reviews, in one live view.
-- **Live payroll tracker:** one view of pay, contracts and invoices that flags issues before payday.
-- **Manish People Ops Bot:** a Slack bot, built with Devin, that answers the team's people-ops questions.
-- **Team performance tracker:** encrypted, with a Slack sign-in for leadership.
-- **Time off in Slack:** compared Slack-first time-off tools, then rolled out Calamari, so people request leave, managers approve and everyone sees balances without leaving Slack.
-- **Performance and bonus tool:** enter appraisals and bonuses directly, no spreadsheet reconciling.
-- **Self-updating org chart:** joiners, leavers and managers kept in sync from one master sheet.
-- **Warm-start onboarding kit:** welcome messages before day one, then check-ins at week one and month one.
-
-</details>
-
-<details>
-<summary>⚙️ <b>Automation</b> · 4 tools</summary>
-
-These draft and I approve, so nothing sends on its own.
-
-- **Daily screening report:** built each weekday from Gem, Wellfound and the calendar, then saved as a Slack draft for review.
-- **Gem screening agent:** scores new applicants against each role's rubric every morning and drafts intro or decline emails. Rejects wait for my approval.
-- **Inbox priority bot:** sorts new mail into P1, P2 and P3 every two hours, drafts replies and pings me only for P1.
-- **Handover playbook:** everything the team needs to keep hiring and payroll moving while I'm away.
-
-</details>
-
-<h3 align="center">🧲 My sourcing toolkit</h3>
-
-<details>
-<summary>Extensions, email finders and search tricks I use every day</summary>
-
-- 🧩 **Chrome extensions:** ContactOut · Lusha · SignalHire · Apollo.io · Dux-Soup
-- 📧 **Email finders:** Hunter.io · RocketReach · Wiza · Kendo · Snov.io
-- 🤖 **Scrapers and sourcing platforms:** Phantombuster · SeekOut · hireEZ
-- 🔍 **Sourcing hacks:**
-  - **Developer sourcing** on GitHub, Stack Overflow and Kaggle
-  - **LinkedIn Recruiter tricks:** saved searches, spotlights and smart filters
-
-</details>
+<p align="center">The two linked tools are free to try, with no sign-in. <b><a href="https://manish-portfolio-sepia.vercel.app/built">See what each one does →</a></b></p>
 
 <h3 align="center">🧪 Daily stack</h3>
 
