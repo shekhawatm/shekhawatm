@@ -31,7 +31,7 @@
 <p align="center">I add tools before headcount. <b><a href="https://manish-portfolio-sepia.vercel.app/built">See them all →</a></b></p>
 
 <details open>
-<summary>22 tools for recruiting, sourcing, people ops and automation</summary>
+<summary>Tools for recruiting, sourcing, people ops and automation</summary>
 
 - 🎯 **Recruiting:** Candidate board · Pipeline · Referrals bot · Assignments · Playbooks
 - 🧭 **Sourcing:** [X-Ray Finder](https://xray-finder.vercel.app) · [Boolean search](https://boolean-search-stringer.vercel.app) · String builder · Sourcing hub · Outreach
