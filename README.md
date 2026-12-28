@@ -32,7 +32,7 @@
 
 <table align="center">
   <tr>
-    <td valign="top" width="25%">
+    <td valign="top" width="163">
       <details>
         <summary>🎯 <b>Recruiting</b><br><sub>5 tools</sub></summary>
         <br>
@@ -43,7 +43,7 @@
         📖 <b>Playbooks</b><br>Hiring guides made with Claude.
       </details>
     </td>
-    <td valign="top" width="25%">
+    <td valign="top" width="163">
       <details>
         <summary>🧭 <b>Sourcing</b><br><sub>5 tools</sub></summary>
         <br>
@@ -54,7 +54,7 @@
         💌 <b>Outreach</b><br>Personal notes with automatic reminders.
       </details>
     </td>
-    <td valign="top" width="25%">
+    <td valign="top" width="163">
       <details>
         <summary>🤝 <b>People Ops</b><br><sub>8 tools</sub></summary>
         <br>
@@ -68,7 +68,7 @@
         🎁 <b>Onboarding</b><br>A welcome before day one, check-ins after.
       </details>
     </td>
-    <td valign="top" width="25%">
+    <td valign="top" width="163">
       <details>
         <summary>⚙️ <b>Automation</b><br><sub>4 tools</sub></summary>
         <br>
