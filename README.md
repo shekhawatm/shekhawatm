@@ -6,7 +6,7 @@
 10+ years building lean, global teams, now with AI agents doing the busywork.
 
 [![Website](https://img.shields.io/badge/Website-Visit-C2410C?style=flat-square&logo=vercel&logoColor=white)](https://manish-portfolio-sepia.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manishshekhawatradar/)
+[![LinkedIn](assets/badges/linkedin.svg)](https://www.linkedin.com/in/manishshekhawatradar/)
 [![Email](https://img.shields.io/badge/Email-Say%20hi-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:shekhawatm57@gmail.com)
 
 🚀 A rocket flies around my site. **[Catch it](https://manish-portfolio-sepia.vercel.app/)** and it becomes your cursor.
@@ -62,19 +62,19 @@
 
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white)
-![Devin](https://img.shields.io/badge/Devin-57606A?style=flat-square)
-![Slack](https://img.shields.io/badge/Slack-4A154B?style=flat-square&logo=slack&logoColor=white)
+![Devin](assets/badges/devin.svg)
+![Slack](assets/badges/slack.svg)
 ![Notion](https://img.shields.io/badge/Notion-57606A?style=flat-square&logo=notion&logoColor=white)
-![Gem](https://img.shields.io/badge/Gem-5B46E5?style=flat-square)
+![Gem](assets/badges/gem.svg)
 ![Google Workspace](https://img.shields.io/badge/Google%20Workspace-4285F4?style=flat-square&logo=google&logoColor=white)
-![Steady](https://img.shields.io/badge/Steady-0F766E?style=flat-square)
+![Steady](assets/badges/steady.svg)
 ![Shortcut](https://img.shields.io/badge/Shortcut-2F6FDB?style=flat-square&logo=shortcut&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-57606A?style=flat-square&logo=vercel&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-57606A?style=flat-square&logo=github&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-57606A?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-57606A?style=flat-square&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Wellfound](https://img.shields.io/badge/Wellfound-EC4A4A?style=flat-square)
-![Calamari](https://img.shields.io/badge/Calamari-0E9F6E?style=flat-square)
+![Wellfound](assets/badges/wellfound.svg)
+![Calamari](assets/badges/calamari.svg)
 
 </div>
