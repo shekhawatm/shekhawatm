@@ -42,6 +42,16 @@
 
 </details>
 
+<h3 align="center">🔒 Behind the scenes</h3>
+
+<p align="center">19 projects here, only 3 are public. A few of the private ones:</p>
+
+- 🧭 **Sourcing hub:** talent intelligence in one place
+- 📊 **Pipeline tracker:** every open role, live
+- 🏆 **Team tracker:** how the HR team is doing
+- 🗺️ **Journey tracker:** six years of hiring, people ops and tools
+- 🌐 **[My portfolio](https://manish-portfolio-sepia.vercel.app/):** the code is private, the site is open
+
 <h3 align="center">🧲 My sourcing toolkit</h3>
 
 <details>
