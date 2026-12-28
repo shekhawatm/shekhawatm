@@ -9,6 +9,8 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manishshekhawatradar/)
 [![Email](https://img.shields.io/badge/Email-Say%20hi-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:shekhawatm57@gmail.com)
 
+🚀 A rocket flies around my site. **[Catch it](https://manish-portfolio-sepia.vercel.app/)** and it becomes your cursor.
+
 </div>
 
 <h3 align="center">🏢 Hired for and alongside teams at</h3>
