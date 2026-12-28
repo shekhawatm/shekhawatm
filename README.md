@@ -30,9 +30,9 @@
 
 <p align="center">I add tools before headcount. Click a group to open it. <b><a href="https://manish-portfolio-sepia.vercel.app/built">See them all →</a></b></p>
 
-<table align="left">
+<table align="center">
   <tr>
-    <td valign="top" width="210">
+    <td valign="top" width="25%">
       <details>
         <summary>🎯 <b>Recruiting</b> · 5</summary>
         <br>
@@ -43,11 +43,7 @@
         📖 <b>Playbooks</b><br>Hiring guides made with Claude.
       </details>
     </td>
-  </tr>
-</table>
-<table align="left">
-  <tr>
-    <td valign="top" width="210">
+    <td valign="top" width="25%">
       <details>
         <summary>🧭 <b>Sourcing</b> · 5</summary>
         <br>
@@ -58,11 +54,7 @@
         💌 <b>Outreach</b><br>Personal notes with automatic reminders.
       </details>
     </td>
-  </tr>
-</table>
-<table align="left">
-  <tr>
-    <td valign="top" width="210">
+    <td valign="top" width="25%">
       <details>
         <summary>🤝 <b>People Ops</b> · 8</summary>
         <br>
@@ -76,11 +68,7 @@
         🎁 <b>Onboarding</b><br>A welcome before day one, check-ins after.
       </details>
     </td>
-  </tr>
-</table>
-<table align="left">
-  <tr>
-    <td valign="top" width="210">
+    <td valign="top" width="25%">
       <details>
         <summary>⚙️ <b>Automation</b> · 4</summary>
         <br>
@@ -92,7 +80,6 @@
     </td>
   </tr>
 </table>
-<br clear="all">
 
 <h3 align="center">🧲 My sourcing toolkit</h3>
 
