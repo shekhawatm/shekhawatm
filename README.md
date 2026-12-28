@@ -28,58 +28,17 @@
 
 <h3 align="center">🛠️ What I build</h3>
 
-<p align="center">I add tools before headcount. Click a group to open it. <b><a href="https://manish-portfolio-sepia.vercel.app/built">See them all →</a></b></p>
+<p align="center">I add tools before headcount. <b><a href="https://manish-portfolio-sepia.vercel.app/built">See them all →</a></b></p>
 
-<table align="center">
-  <tr>
-    <td valign="top" width="163">
-      <details>
-        <summary>🎯 <b>Recruiting</b><br><sub>5 tools</sub></summary>
-        <br>
-        📋 <b>Candidate board</b><br>Live hiring status, no need to ask.<br><br>
-        📊 <b>Pipeline</b><br>Every open role, ranked daily.<br><br>
-        🤝 <b>Referrals bot</b><br>Fit, reason and next step in Slack.<br><br>
-        📝 <b>Assignments</b><br>Take-home due dates and reminders.<br><br>
-        📖 <b>Playbooks</b><br>Hiring guides made with Claude.
-      </details>
-    </td>
-    <td valign="top" width="163">
-      <details>
-        <summary>🧭 <b>Sourcing</b><br><sub>5 tools</sub></summary>
-        <br>
-        🔭 <b><a href="https://xray-finder.vercel.app">X-Ray Finder</a></b><br>One search across 16 networks.<br><br>
-        🧵 <b><a href="https://boolean-search-stringer.vercel.app">Boolean search</a></b><br>Every search string for a role.<br><br>
-        🪄 <b>String builder</b><br>Job description in, search strings out.<br><br>
-        🧮 <b>Sourcing hub</b><br>A sourcing hub with a pay calculator.<br><br>
-        💌 <b>Outreach</b><br>Personal notes with automatic reminders.
-      </details>
-    </td>
-    <td valign="top" width="163">
-      <details>
-        <summary>🤝 <b>People Ops</b><br><sub>8 tools</sub></summary>
-        <br>
-        ⏳ <b>Trials</b><br>Every new-hire trial in one view.<br><br>
-        💰 <b>Payroll</b><br>Flags issues before payday.<br><br>
-        🤖 <b>People Ops bot</b><br>Answers people-ops questions in Slack.<br><br>
-        📈 <b>Performance</b><br>Private, for leadership.<br><br>
-        🌴 <b>Time off</b><br>Leave requests and approvals, with Calamari.<br><br>
-        🎯 <b>Appraisals</b><br>Appraisals without spreadsheets.<br><br>
-        🌳 <b>Org chart</b><br>In sync from one master sheet.<br><br>
-        🎁 <b>Onboarding</b><br>A welcome before day one, check-ins after.
-      </details>
-    </td>
-    <td valign="top" width="163">
-      <details>
-        <summary>⚙️ <b>Automation</b><br><sub>4 tools</sub></summary>
-        <br>
-        📰 <b>Daily report</b><br>A Slack draft every weekday.<br><br>
-        💎 <b>Screening agent</b><br>Scores applicants. I approve rejects.<br><br>
-        📬 <b>Inbox bot</b><br>Sorts mail and drafts replies.<br><br>
-        🔑 <b>Handover</b><br>Keeps work moving while I'm away.
-      </details>
-    </td>
-  </tr>
-</table>
+<details open>
+<summary>22 tools for recruiting, sourcing, people ops and automation</summary>
+
+- 🎯 **Recruiting:** Candidate board · Pipeline · Referrals bot · Assignments · Playbooks
+- 🧭 **Sourcing:** [X-Ray Finder](https://xray-finder.vercel.app) · [Boolean search](https://boolean-search-stringer.vercel.app) · String builder · Sourcing hub · Outreach
+- 🤝 **People Ops:** Trials · Payroll · People Ops bot · Performance · Time off · Appraisals · Org chart · Onboarding
+- ⚙️ **Automation:** Daily report · Screening agent · Inbox bot · Handover
+
+</details>
 
 <h3 align="center">🧲 My sourcing toolkit</h3>
 
