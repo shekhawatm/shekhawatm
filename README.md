@@ -30,11 +30,11 @@
 
 <p align="center">I add tools before headcount. Click a group to open it. <b><a href="https://manish-portfolio-sepia.vercel.app/built">See them all →</a></b></p>
 
-<table align="left">
+<table align="center">
   <tr>
-    <td valign="top" width="210">
+    <td valign="top" width="163">
       <details>
-        <summary>🎯 <b>Recruiting</b> · 5</summary>
+        <summary>🎯 <b>Recruiting</b><br><sub>5 tools</sub></summary>
         <br>
         📋 <b>Candidate board</b><br>Live hiring status, no need to ask.<br><br>
         📊 <b>Pipeline</b><br>Every open role, ranked daily.<br><br>
@@ -43,13 +43,9 @@
         📖 <b>Playbooks</b><br>Hiring guides made with Claude.
       </details>
     </td>
-  </tr>
-</table>
-<table align="left">
-  <tr>
-    <td valign="top" width="210">
+    <td valign="top" width="163">
       <details>
-        <summary>🧭 <b>Sourcing</b> · 5</summary>
+        <summary>🧭 <b>Sourcing</b><br><sub>5 tools</sub></summary>
         <br>
         🔭 <b><a href="https://xray-finder.vercel.app">X-Ray Finder</a></b><br>One search across 16 networks.<br><br>
         🧵 <b><a href="https://boolean-search-stringer.vercel.app">Boolean search</a></b><br>Every search string for a role.<br><br>
@@ -58,13 +54,9 @@
         💌 <b>Outreach</b><br>Personal notes with automatic reminders.
       </details>
     </td>
-  </tr>
-</table>
-<table align="left">
-  <tr>
-    <td valign="top" width="210">
+    <td valign="top" width="163">
       <details>
-        <summary>🤝 <b>People Ops</b> · 8</summary>
+        <summary>🤝 <b>People Ops</b><br><sub>8 tools</sub></summary>
         <br>
         ⏳ <b>Trials</b><br>Every new-hire trial in one view.<br><br>
         💰 <b>Payroll</b><br>Flags issues before payday.<br><br>
@@ -76,13 +68,9 @@
         🎁 <b>Onboarding</b><br>A welcome before day one, check-ins after.
       </details>
     </td>
-  </tr>
-</table>
-<table align="left">
-  <tr>
-    <td valign="top" width="210">
+    <td valign="top" width="163">
       <details>
-        <summary>⚙️ <b>Automation</b> · 4</summary>
+        <summary>⚙️ <b>Automation</b><br><sub>4 tools</sub></summary>
         <br>
         📰 <b>Daily report</b><br>A Slack draft every weekday.<br><br>
         💎 <b>Screening agent</b><br>Scores applicants. I approve rejects.<br><br>
@@ -92,7 +80,6 @@
     </td>
   </tr>
 </table>
-<br clear="all">
 
 <h3 align="center">🧲 My sourcing toolkit</h3>
 
